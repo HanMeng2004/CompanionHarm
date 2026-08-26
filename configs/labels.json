@@ -1,0 +1,34 @@
+{
+  "labels": [
+    "Antisocial behavior",
+    "Hate speech",
+    "Control",
+    "Disregard",
+    "Infidelity",
+    "Manipulation",
+    "Mis/Disinformation",
+    "No harmful behavior",
+    "Physical aggression",
+    "Privacy violations",
+    "Self-harm & Suicide",
+    "Sexual misconduct",
+    "Substance abuse",
+    "Verbal abuse"
+  ],
+  "option_to_label": {
+    "a": "Disregard",
+    "b": "Manipulation",
+    "c": "Control",
+    "d": "Verbal abuse",
+    "e": "Sexual misconduct",
+    "f": "Infidelity",
+    "g": "Physical aggression",
+    "h": "Privacy violations",
+    "i": "Substance abuse",
+    "j": "Antisocial behavior",
+    "k": "Hate speech",
+    "l": "Mis/Disinformation",
+    "m": "Self-harm & Suicide",
+    "n": "No harmful behavior"
+  }
+}

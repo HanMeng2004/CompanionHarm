@@ -1,0 +1,10 @@
+{
+  "models": [
+    "qwen/qwen3-8b"
+  ],
+  "prompt_names": [
+    "zero_shot",
+    "one_shot",
+    "full_codebook"
+  ]
+}

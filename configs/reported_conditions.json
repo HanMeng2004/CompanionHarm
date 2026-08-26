@@ -1,0 +1,24 @@
+{
+  "models": [
+    "anthropic/claude-opus-4.7",
+    "google/gemini-3.1-pro-preview",
+    "meta-llama/llama-3.1-70b-instruct",
+    "meta-llama/llama-3.1-8b-instruct",
+    "openai/gpt-5.5",
+    "qwen/qwen3-32b",
+    "qwen/qwen3-8b",
+    "fine-tuned/qwen3-8b"
+  ],
+  "prompt_names": [
+    "zero_shot",
+    "one_shot",
+    "full_codebook"
+  ],
+  "test_utterances": 1391,
+  "test_conversations": 420,
+  "temperature": 0,
+  "top_p": 1,
+  "seed_where_supported": 20260512,
+  "reasoning_effort_where_supported": "none",
+  "max_completion_tokens": 96
+}

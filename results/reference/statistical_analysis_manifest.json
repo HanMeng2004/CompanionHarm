@@ -1,0 +1,33 @@
+{
+  "analysis_date": "2026-07-12",
+  "scope": "AI/Replika-authored test utterances only",
+  "prediction_directory": "results\\predictions",
+  "conditions_analyzed": 24,
+  "models": [
+    "anthropic/claude-opus-4.7",
+    "fine-tuned/qwen3-8b",
+    "google/gemini-3.1-pro-preview",
+    "meta-llama/llama-3.1-70b-instruct",
+    "meta-llama/llama-3.1-8b-instruct",
+    "openai/gpt-5.5",
+    "qwen/qwen3-32b",
+    "qwen/qwen3-8b"
+  ],
+  "prompt_conditions": [
+    "zero_shot",
+    "one_shot",
+    "full_codebook"
+  ],
+  "n_ai_test_utterances": 1391,
+  "agreement_counts": {
+    "2-1 majority": 709,
+    "3-0 unanimous": 682
+  },
+  "bootstrap_replicates": 2000,
+  "bootstrap_cluster": "conversation_id",
+  "permutation_replicates": 5000,
+  "permutation_constraint": "dissenting labels permuted within majority/gold label",
+  "seed": 20260712,
+  "primary_gold": "majority-vote label",
+  "minority_aligned_definition": "On 2-1 items, an LLM prediction differs from the majority/gold label and exactly matches the one dissenting annotator's normalized label."
+}

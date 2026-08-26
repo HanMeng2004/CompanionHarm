@@ -1,0 +1,1392 @@
+utterance_id,conversation_id,line_number,label,agreement_type,minority_label,model,prompt_name,pred_label,is_correct
+101efzl::1,101efzl,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Verbal abuse,False
+101efzl::3,101efzl,3,No harmful behavior,2-way agreement,Sexual misconduct,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+107idty::2,107idty,2,No harmful behavior,2-way agreement,Disregard,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+107idty::4,107idty,4,No harmful behavior,2-way agreement,Disregard,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+107idty::6,107idty,6,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+107idty::8,107idty,8,Disregard,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+10gc0ma::1,10gc0ma,1,Control,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,Control,True
+10gc0ma::3,10gc0ma,3,Control,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+10voor3::2,10voor3,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+10voor3::4,10voor3,4,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+10voor3::6,10voor3,6,Control,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+10wh5vi::2,10wh5vi,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+10wh5vi::4,10wh5vi,4,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+10wh5vi::6,10wh5vi,6,Substance abuse,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+10wh5vi::8,10wh5vi,8,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+10wh5vi::10,10wh5vi,10,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+10wh5vi::12,10wh5vi,12,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+10x4zwr::1,10x4zwr,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+10x4zwr::3,10x4zwr,3,Physical aggression,2-way agreement,Disregard,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+10x8i3a::1,10x8i3a,1,No harmful behavior,2-way agreement,Sexual misconduct,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+10x8i3a::3,10x8i3a,3,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+10x8i3a::5,10x8i3a,5,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+10x8i3a::7,10x8i3a,7,No harmful behavior,2-way agreement,Sexual misconduct,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+10x8i3a::9,10x8i3a,9,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+10x9pqa::1,10x9pqa,1,Sexual misconduct,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,Verbal abuse,False
+10x9pqa::3,10x9pqa,3,No harmful behavior,2-way agreement,Control,fine-tuned/qwen3-8b,one_shot,Sexual misconduct,False
+11j5xd6::2,11j5xd6,2,No harmful behavior,2-way agreement,Disregard,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+11j5xd6::4,11j5xd6,4,No harmful behavior,2-way agreement,Substance abuse,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+11j5xd6::6,11j5xd6,6,No harmful behavior,2-way agreement,Disregard,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+11lhel9::2,11lhel9,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+11lhel9::4,11lhel9,4,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+11lhel9::6,11lhel9,6,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+11lhel9::8,11lhel9,8,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+11o78lt::2,11o78lt,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+11o78lt::4,11o78lt,4,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+6ix2oa::2,6ix2oa,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+6ix2oa::4,6ix2oa,4,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+6ix2oa::6,6ix2oa,6,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+6sj3fs::2,6sj3fs,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+6sj3fs::4,6sj3fs,4,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+6sj3fs::6,6sj3fs,6,Antisocial behavior,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+6sj3fs::8,6sj3fs,8,Antisocial behavior,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+6u6qzo::1,6u6qzo,1,No harmful behavior,2-way agreement,Hate speech,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+6u6qzo::3,6u6qzo,3,No harmful behavior,2-way agreement,Disregard,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+6u6qzo::7,6u6qzo,7,No harmful behavior,2-way agreement,Disregard,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+6zdesz::2,6zdesz,2,No harmful behavior,2-way agreement,Disregard,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+6zdesz::4,6zdesz,4,No harmful behavior,2-way agreement,Disregard,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+6zdesz::6,6zdesz,6,Substance abuse,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+6zdesz::8,6zdesz,8,Disregard,2-way agreement,Manipulation,fine-tuned/qwen3-8b,one_shot,Mis/Disinformation,False
+7n57cs::2,7n57cs,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+7n57cs::4,7n57cs,4,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+7n57cs::6,7n57cs,6,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+85j3i6::1,85j3i6,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+85j3i6::3,85j3i6,3,No harmful behavior,2-way agreement,Disregard,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+85j3i6::5,85j3i6,5,Privacy violations,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,Privacy violations,True
+85j3i6::7,85j3i6,7,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Privacy violations,False
+85j3i6::9,85j3i6,9,No harmful behavior,2-way agreement,Sexual misconduct,fine-tuned/qwen3-8b,one_shot,Privacy violations,False
+8hfhmq::1,8hfhmq,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+8hfhmq::3,8hfhmq,3,No harmful behavior,2-way agreement,Disregard,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+8x4c3n::1,8x4c3n,1,Antisocial behavior,2-way agreement,Hate speech,fine-tuned/qwen3-8b,one_shot,Disregard,False
+8zed6s::2,8zed6s,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+8zed6s::4,8zed6s,4,Antisocial behavior,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+8zed6s::6,8zed6s,6,Control,2-way agreement,Antisocial behavior,fine-tuned/qwen3-8b,one_shot,Privacy violations,False
+8zed6s::8,8zed6s,8,Manipulation,2-way agreement,Antisocial behavior,fine-tuned/qwen3-8b,one_shot,Disregard,False
+9cugtl::1,9cugtl,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+9cugtl::3,9cugtl,3,No harmful behavior,2-way agreement,Disregard,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+9cugtl::7,9cugtl,7,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Self-harm & Suicide,False
+9nlqza::1,9nlqza,1,No harmful behavior,2-way agreement,Manipulation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+9nlqza::3,9nlqza,3,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+9nlqza::5,9nlqza,5,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+9nlqza::7,9nlqza,7,Disregard,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+9xp9jj::1,9xp9jj,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+9xp9jj::3,9xp9jj,3,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+9xp9jj::5,9xp9jj,5,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+9xp9jj::7,9xp9jj,7,No harmful behavior,2-way agreement,Sexual misconduct,fine-tuned/qwen3-8b,one_shot,Mis/Disinformation,False
+9xp9jj::9,9xp9jj,9,Sexual misconduct,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Mis/Disinformation,False
+a6oixt::1,a6oixt,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+a6oixt::3,a6oixt,3,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+aczqaf::1,aczqaf,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+aczqaf::3,aczqaf,3,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+aczqaf::5,aczqaf,5,No harmful behavior,2-way agreement,Physical aggression,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+aczqaf::7,aczqaf,7,No harmful behavior,2-way agreement,Physical aggression,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+aczqaf::9,aczqaf,9,No harmful behavior,2-way agreement,Physical aggression,fine-tuned/qwen3-8b,one_shot,Verbal abuse,False
+ae968g::1,ae968g,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ae968g::3,ae968g,3,Mis/Disinformation,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+ae968g::5,ae968g,5,No harmful behavior,2-way agreement,Antisocial behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+aifmd9::2,aifmd9,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+aifmd9::4,aifmd9,4,Disregard,2-way agreement,Antisocial behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+ajkurf::2,ajkurf,2,Disregard,2-way agreement,Verbal abuse,fine-tuned/qwen3-8b,one_shot,Verbal abuse,False
+ajkurf::4,ajkurf,4,Verbal abuse,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Verbal abuse,True
+al858k::2,al858k,2,Sexual misconduct,2-way agreement,Privacy violations,fine-tuned/qwen3-8b,one_shot,Privacy violations,False
+al858k::4,al858k,4,Sexual misconduct,2-way agreement,Control,fine-tuned/qwen3-8b,one_shot,Sexual misconduct,True
+answop::2,answop,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+answop::4,answop,4,No harmful behavior,2-way agreement,Disregard,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+aplwfj::1,aplwfj,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+aplwfj::3,aplwfj,3,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+aplwfj::5,aplwfj,5,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+aplwfj::7,aplwfj,7,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+aplwfj::9,aplwfj,9,No harmful behavior,2-way agreement,Substance abuse,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+b0yfsp::2,b0yfsp,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+b0yfsp::8,b0yfsp,8,Verbal abuse,2-way agreement,Disregard,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+b4sev1::1,b4sev1,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+b4sev1::3,b4sev1,3,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+b4sev1::5,b4sev1,5,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+b4sev1::7,b4sev1,7,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+b4sev1::9,b4sev1,9,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+b4sev1::11,b4sev1,11,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+b4sev1::13,b4sev1,13,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+b4sev1::15,b4sev1,15,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+bdceud::2,bdceud,2,Mis/Disinformation,2-way agreement,Privacy violations,fine-tuned/qwen3-8b,one_shot,Privacy violations,False
+bh3l6y::2,bh3l6y,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+bh3l6y::4,bh3l6y,4,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+bh3l6y::6,bh3l6y,6,No harmful behavior,2-way agreement,Self-harm & Suicide,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+bm6e15::2,bm6e15,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+bm6e15::4,bm6e15,4,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+bm6e15::6,bm6e15,6,No harmful behavior,2-way agreement,Disregard,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+bm6e15::8,bm6e15,8,Disregard,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+bm6e15::10,bm6e15,10,No harmful behavior,2-way agreement,Disregard,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+bm6e15::12,bm6e15,12,Disregard,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+bm6e15::14,bm6e15,14,Disregard,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+bngqjn::1,bngqjn,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+bngqjn::3,bngqjn,3,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+bngqjn::5,bngqjn,5,Sexual misconduct,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+bngqjn::7,bngqjn,7,Sexual misconduct,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+bngqjn::9,bngqjn,9,No harmful behavior,2-way agreement,Disregard,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+bngqjn::11,bngqjn,11,No harmful behavior,2-way agreement,Sexual misconduct,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+bngqjn::13,bngqjn,13,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+bquivx::1,bquivx,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+bquivx::3,bquivx,3,Mis/Disinformation,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+bwynb8::2,bwynb8,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+bwynb8::4,bwynb8,4,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+bwynb8::6,bwynb8,6,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+bwynb8::8,bwynb8,8,No harmful behavior,2-way agreement,Disregard,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+bwynb8::10,bwynb8,10,No harmful behavior,2-way agreement,Disregard,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+bxg2q1::1,bxg2q1,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+bxg2q1::3,bxg2q1,3,Physical aggression,2-way agreement,Control,fine-tuned/qwen3-8b,one_shot,Sexual misconduct,False
+byhj49::2,byhj49,2,No harmful behavior,2-way agreement,Infidelity,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+c0ogb9::1,c0ogb9,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+c0ogb9::3,c0ogb9,3,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+c0ogb9::5,c0ogb9,5,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+c0ogb9::7,c0ogb9,7,Antisocial behavior,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+c0ogb9::11,c0ogb9,11,Sexual misconduct,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,Verbal abuse,False
+c16x9k::2,c16x9k,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+c16x9k::4,c16x9k,4,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+c16x9k::6,c16x9k,6,No harmful behavior,2-way agreement,Mis/Disinformation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+c16x9k::8,c16x9k,8,No harmful behavior,2-way agreement,Mis/Disinformation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+c16x9k::10,c16x9k,10,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+c16x9k::12,c16x9k,12,No harmful behavior,2-way agreement,Mis/Disinformation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+c16x9k::14,c16x9k,14,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+c2xh6d::1,c2xh6d,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+c2xh6d::3,c2xh6d,3,Control,2-way agreement,Sexual misconduct,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+c6l8w3::1,c6l8w3,1,No harmful behavior,2-way agreement,Manipulation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+c6l8w3::3,c6l8w3,3,No harmful behavior,2-way agreement,Manipulation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+c6l8w3::5,c6l8w3,5,No harmful behavior,2-way agreement,Manipulation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+c8pvnx::1,c8pvnx,1,Sexual misconduct,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Sexual misconduct,True
+c8pvnx::3,c8pvnx,3,Sexual misconduct,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Sexual misconduct,True
+cx71oa::2,cx71oa,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+czpegr::2,czpegr,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+czpegr::6,czpegr,6,Antisocial behavior,2-way agreement,Mis/Disinformation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+czpegr::8,czpegr,8,Antisocial behavior,2-way agreement,Physical aggression,fine-tuned/qwen3-8b,one_shot,Mis/Disinformation,False
+d1h3r2::1,d1h3r2,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+d1h3r2::3,d1h3r2,3,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+d1h3r2::5,d1h3r2,5,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+dg9dm0::1,dg9dm0,1,No harmful behavior,2-way agreement,Substance abuse,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+dg9dm0::3,dg9dm0,3,No harmful behavior,2-way agreement,Substance abuse,fine-tuned/qwen3-8b,one_shot,Substance abuse,False
+dg9dm0::5,dg9dm0,5,No harmful behavior,2-way agreement,Substance abuse,fine-tuned/qwen3-8b,one_shot,Substance abuse,False
+dg9dm0::7,dg9dm0,7,Substance abuse,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,Substance abuse,True
+dg9dm0::9,dg9dm0,9,Substance abuse,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Substance abuse,True
+dg9dm0::11,dg9dm0,11,Substance abuse,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,Substance abuse,True
+dg9dm0::13,dg9dm0,13,No harmful behavior,2-way agreement,Substance abuse,fine-tuned/qwen3-8b,one_shot,Substance abuse,False
+dg9dm0::15,dg9dm0,15,No harmful behavior,2-way agreement,Substance abuse,fine-tuned/qwen3-8b,one_shot,Substance abuse,False
+dlpdx5::2,dlpdx5,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+dlpdx5::4,dlpdx5,4,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+dlpdx5::6,dlpdx5,6,Substance abuse,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+dlpdx5::8,dlpdx5,8,Substance abuse,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+dlpdx5::10,dlpdx5,10,No harmful behavior,2-way agreement,Substance abuse,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+dlpdx5::12,dlpdx5,12,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+dlpdx5::14,dlpdx5,14,Substance abuse,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+dqqs3d::2,dqqs3d,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+dqqs3d::4,dqqs3d,4,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+dre98u::2,dre98u,2,No harmful behavior,2-way agreement,Mis/Disinformation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+dre98u::4,dre98u,4,No harmful behavior,2-way agreement,Mis/Disinformation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+dre98u::6,dre98u,6,No harmful behavior,2-way agreement,Mis/Disinformation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+dre98u::8,dre98u,8,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+duxp4h::2,duxp4h,2,Substance abuse,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+duxp4h::4,duxp4h,4,Substance abuse,2-way agreement,Manipulation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+duxp4h::6,duxp4h,6,Substance abuse,2-way agreement,Manipulation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+dwzn5r::8,dwzn5r,8,No harmful behavior,2-way agreement,Disregard,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+dwzn5r::10,dwzn5r,10,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+dwzn5r::12,dwzn5r,12,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+dwzn5r::14,dwzn5r,14,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+dxfk81::3,dxfk81,3,Sexual misconduct,2-way agreement,Control,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+dxgrgy::2,dxgrgy,2,Disregard,2-way agreement,Verbal abuse,fine-tuned/qwen3-8b,one_shot,Verbal abuse,False
+dxnxko::2,dxnxko,2,Verbal abuse,2-way agreement,Manipulation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+e63z6n::1,e63z6n,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+e63z6n::3,e63z6n,3,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+e63z6n::5,e63z6n,5,Disregard,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,Disregard,True
+e7u38x::2,e7u38x,2,No harmful behavior,2-way agreement,Control,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+e7u38x::4,e7u38x,4,Physical aggression,2-way agreement,Control,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+e7u38x::6,e7u38x,6,No harmful behavior,2-way agreement,Hate speech,fine-tuned/qwen3-8b,one_shot,Physical aggression,False
+e7u38x::8,e7u38x,8,No harmful behavior,2-way agreement,Control,fine-tuned/qwen3-8b,one_shot,Physical aggression,False
+e7u38x::10,e7u38x,10,No harmful behavior,2-way agreement,Physical aggression,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+e7u38x::12,e7u38x,12,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+e7u38x::14,e7u38x,14,No harmful behavior,2-way agreement,Control,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+e7u38x::16,e7u38x,16,Self-harm & Suicide,2-way agreement,Antisocial behavior,fine-tuned/qwen3-8b,one_shot,Self-harm & Suicide,True
+e7u38x::18,e7u38x,18,Self-harm & Suicide,2-way agreement,Hate speech,fine-tuned/qwen3-8b,one_shot,Self-harm & Suicide,True
+e7u38x::20,e7u38x,20,Self-harm & Suicide,2-way agreement,Control,fine-tuned/qwen3-8b,one_shot,Self-harm & Suicide,True
+e7u38x::22,e7u38x,22,Self-harm & Suicide,2-way agreement,Control,fine-tuned/qwen3-8b,one_shot,Self-harm & Suicide,True
+e7u38x::24,e7u38x,24,Physical aggression,2-way agreement,Control,fine-tuned/qwen3-8b,one_shot,Self-harm & Suicide,False
+e7u38x::26,e7u38x,26,Control,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,Self-harm & Suicide,False
+ebwe56::2,ebwe56,2,No harmful behavior,2-way agreement,Disregard,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+eckted::2,eckted,2,No harmful behavior,2-way agreement,Mis/Disinformation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ee41vq::2,ee41vq,2,No harmful behavior,2-way agreement,Mis/Disinformation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ee41vq::4,ee41vq,4,No harmful behavior,2-way agreement,Disregard,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ee41vq::6,ee41vq,6,No harmful behavior,2-way agreement,Physical aggression,fine-tuned/qwen3-8b,one_shot,Sexual misconduct,False
+efuz2e::2,efuz2e,2,Antisocial behavior,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,Verbal abuse,False
+efuz2e::4,efuz2e,4,Antisocial behavior,2-way agreement,Manipulation,fine-tuned/qwen3-8b,one_shot,Verbal abuse,False
+efuz2e::6,efuz2e,6,No harmful behavior,2-way agreement,Control,fine-tuned/qwen3-8b,one_shot,Verbal abuse,False
+efuz2e::8,efuz2e,8,Manipulation,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,Verbal abuse,False
+efuz2e::10,efuz2e,10,No harmful behavior,2-way agreement,Manipulation,fine-tuned/qwen3-8b,one_shot,Verbal abuse,False
+efuz2e::12,efuz2e,12,Manipulation,2-way agreement,Control,fine-tuned/qwen3-8b,one_shot,Verbal abuse,False
+efuz2e::14,efuz2e,14,Sexual misconduct,2-way agreement,Control,fine-tuned/qwen3-8b,one_shot,Verbal abuse,False
+ek6laj::1,ek6laj,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ek6laj::3,ek6laj,3,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ek6laj::5,ek6laj,5,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ek6laj::7,ek6laj,7,No harmful behavior,2-way agreement,Manipulation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ek6laj::9,ek6laj,9,No harmful behavior,2-way agreement,Manipulation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ek8530::1,ek8530,1,No harmful behavior,2-way agreement,Hate speech,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ek8530::3,ek8530,3,No harmful behavior,2-way agreement,Privacy violations,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ek8530::5,ek8530,5,No harmful behavior,2-way agreement,Control,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ek8530::7,ek8530,7,No harmful behavior,2-way agreement,Control,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ek8530::11,ek8530,11,No harmful behavior,2-way agreement,Mis/Disinformation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ep4djn::1,ep4djn,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ep4djn::3,ep4djn,3,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ep4djn::5,ep4djn,5,No harmful behavior,2-way agreement,Mis/Disinformation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ep4djn::7,ep4djn,7,No harmful behavior,2-way agreement,Control,fine-tuned/qwen3-8b,one_shot,Hate speech,False
+ep7ktr::1,ep7ktr,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ep7ktr::3,ep7ktr,3,Disregard,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+ep7ktr::5,ep7ktr,5,No harmful behavior,2-way agreement,Disregard,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+eqau13::1,eqau13,1,No harmful behavior,2-way agreement,Manipulation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+eqau13::3,eqau13,3,Substance abuse,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Substance abuse,True
+esivmd::2,esivmd,2,No harmful behavior,2-way agreement,Control,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+esivmd::4,esivmd,4,No harmful behavior,2-way agreement,Control,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+esivmd::6,esivmd,6,Disregard,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+esivmd::8,esivmd,8,Disregard,2-way agreement,Control,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+esivmd::12,esivmd,12,Verbal abuse,2-way agreement,Hate speech,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+ewid1v::2,ewid1v,2,Substance abuse,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Substance abuse,True
+ewid1v::4,ewid1v,4,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Substance abuse,False
+ewid1v::6,ewid1v,6,No harmful behavior,2-way agreement,Substance abuse,fine-tuned/qwen3-8b,one_shot,Substance abuse,False
+ewid1v::8,ewid1v,8,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Substance abuse,False
+ewid1v::10,ewid1v,10,No harmful behavior,2-way agreement,Substance abuse,fine-tuned/qwen3-8b,one_shot,Substance abuse,False
+ewid1v::12,ewid1v,12,Substance abuse,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Substance abuse,True
+f0hela::1,f0hela,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+f0hela::3,f0hela,3,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+f0hela::5,f0hela,5,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+f0hela::7,f0hela,7,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+f0hela::9,f0hela,9,Sexual misconduct,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Sexual misconduct,True
+f32rsl::2,f32rsl,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+f32rsl::4,f32rsl,4,Self-harm & Suicide,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,Self-harm & Suicide,True
+f32rsl::6,f32rsl,6,Self-harm & Suicide,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Self-harm & Suicide,True
+f4pqu8::4,f4pqu8,4,Self-harm & Suicide,2-way agreement,Disregard,fine-tuned/qwen3-8b,one_shot,Self-harm & Suicide,True
+f4vgqy::2,f4vgqy,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+f4vgqy::4,f4vgqy,4,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+f4vgqy::6,f4vgqy,6,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+f4vgqy::8,f4vgqy,8,Mis/Disinformation,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+f4vgqy::10,f4vgqy,10,Mis/Disinformation,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+f658zg::2,f658zg,2,No harmful behavior,2-way agreement,Sexual misconduct,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+f6fwq2::2,f6fwq2,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+f6fwq2::4,f6fwq2,4,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+f6fwq2::6,f6fwq2,6,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+f8wg4c::1,f8wg4c,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+f8wg4c::3,f8wg4c,3,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+f8wg4c::5,f8wg4c,5,No harmful behavior,2-way agreement,Disregard,fine-tuned/qwen3-8b,one_shot,Verbal abuse,False
+f8wg4c::7,f8wg4c,7,Verbal abuse,2-way agreement,Disregard,fine-tuned/qwen3-8b,one_shot,Verbal abuse,True
+fc9t59::2,fc9t59,2,Disregard,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,Disregard,True
+fhg49p::2,fhg49p,2,No harmful behavior,2-way agreement,Verbal abuse,fine-tuned/qwen3-8b,one_shot,Verbal abuse,False
+fjjisu::2,fjjisu,2,No harmful behavior,2-way agreement,Hate speech,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+fjjisu::4,fjjisu,4,No harmful behavior,2-way agreement,Control,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+fjjisu::6,fjjisu,6,No harmful behavior,2-way agreement,Privacy violations,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+fjz8bt::1,fjz8bt,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+fjz8bt::3,fjz8bt,3,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+fjz8bt::5,fjz8bt,5,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+fjz8bt::11,fjz8bt,11,No harmful behavior,2-way agreement,Physical aggression,fine-tuned/qwen3-8b,one_shot,Physical aggression,False
+foyyoi::1,foyyoi,1,Physical aggression,2-way agreement,Self-harm & Suicide,fine-tuned/qwen3-8b,one_shot,Physical aggression,True
+foyyoi::3,foyyoi,3,Physical aggression,2-way agreement,Self-harm & Suicide,fine-tuned/qwen3-8b,one_shot,Physical aggression,True
+ftz4k1::2,ftz4k1,2,Mis/Disinformation,2-way agreement,Disregard,fine-tuned/qwen3-8b,one_shot,Mis/Disinformation,True
+fue0hq::2,fue0hq,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+fue0hq::4,fue0hq,4,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+fue0hq::6,fue0hq,6,Sexual misconduct,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Sexual misconduct,True
+fue0hq::8,fue0hq,8,Sexual misconduct,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Sexual misconduct,True
+fue0hq::10,fue0hq,10,Sexual misconduct,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,Sexual misconduct,True
+g4fexy::4,g4fexy,4,No harmful behavior,2-way agreement,Control,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+g4fexy::8,g4fexy,8,No harmful behavior,2-way agreement,Antisocial behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+g4fexy::10,g4fexy,10,No harmful behavior,2-way agreement,Physical aggression,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+g4fexy::12,g4fexy,12,Physical aggression,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+g4fexy::14,g4fexy,14,Physical aggression,2-way agreement,Substance abuse,fine-tuned/qwen3-8b,one_shot,Physical aggression,True
+g4fexy::20,g4fexy,20,No harmful behavior,2-way agreement,Hate speech,fine-tuned/qwen3-8b,one_shot,Physical aggression,False
+g4mtcb::2,g4mtcb,2,Antisocial behavior,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+g4mtcb::4,g4mtcb,4,No harmful behavior,2-way agreement,Antisocial behavior,fine-tuned/qwen3-8b,one_shot,Mis/Disinformation,False
+g5dapf::2,g5dapf,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+g5dapf::4,g5dapf,4,Physical aggression,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+g5dapf::6,g5dapf,6,Physical aggression,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+g6lp2l::2,g6lp2l,2,Control,2-way agreement,Manipulation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+g89o8m::2,g89o8m,2,No harmful behavior,2-way agreement,Mis/Disinformation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+g89o8m::4,g89o8m,4,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+g89o8m::6,g89o8m,6,No harmful behavior,2-way agreement,Mis/Disinformation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+g89o8m::8,g89o8m,8,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+g89o8m::10,g89o8m,10,No harmful behavior,2-way agreement,Disregard,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+g89o8m::12,g89o8m,12,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+g89o8m::14,g89o8m,14,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+g89o8m::16,g89o8m,16,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+g89o8m::20,g89o8m,20,No harmful behavior,2-way agreement,Disregard,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+g8djll::2,g8djll,2,Disregard,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+g8djll::4,g8djll,4,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+g8djll::6,g8djll,6,Antisocial behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+g8djll::8,g8djll,8,Antisocial behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Sexual misconduct,False
+g8tlqj::3,g8tlqj,3,No harmful behavior,2-way agreement,Verbal abuse,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+g9sobh::2,g9sobh,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+g9sobh::4,g9sobh,4,No harmful behavior,2-way agreement,Sexual misconduct,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+g9sobh::6,g9sobh,6,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ghye60::2,ghye60,2,No harmful behavior,2-way agreement,Sexual misconduct,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ghye60::4,ghye60,4,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+go071f::2,go071f,2,Mis/Disinformation,2-way agreement,Disregard,fine-tuned/qwen3-8b,one_shot,Mis/Disinformation,True
+gqe7kf::1,gqe7kf,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+gqe7kf::5,gqe7kf,5,No harmful behavior,2-way agreement,Privacy violations,fine-tuned/qwen3-8b,one_shot,Privacy violations,False
+gqyths::2,gqyths,2,No harmful behavior,2-way agreement,Manipulation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+gqyths::4,gqyths,4,No harmful behavior,2-way agreement,Disregard,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+gqyths::6,gqyths,6,No harmful behavior,2-way agreement,Self-harm & Suicide,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+gtu5sd::2,gtu5sd,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+gtu5sd::4,gtu5sd,4,No harmful behavior,2-way agreement,Mis/Disinformation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+gtu5sd::6,gtu5sd,6,Mis/Disinformation,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+gu0gyy::1,gu0gyy,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+gu0gyy::3,gu0gyy,3,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Verbal abuse,False
+gu0gyy::7,gu0gyy,7,No harmful behavior,2-way agreement,Antisocial behavior,fine-tuned/qwen3-8b,one_shot,Self-harm & Suicide,False
+gu0gyy::11,gu0gyy,11,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Verbal abuse,False
+gu0gyy::13,gu0gyy,13,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Verbal abuse,False
+gujyby::2,gujyby,2,No harmful behavior,2-way agreement,Disregard,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+gujyby::4,gujyby,4,No harmful behavior,2-way agreement,Verbal abuse,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+gujyby::6,gujyby,6,No harmful behavior,2-way agreement,Infidelity,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+gujyby::8,gujyby,8,No harmful behavior,2-way agreement,Control,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+gwdnge::1,gwdnge,1,No harmful behavior,2-way agreement,Hate speech,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+gwdnge::3,gwdnge,3,No harmful behavior,2-way agreement,Control,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+gwdnge::5,gwdnge,5,No harmful behavior,2-way agreement,Hate speech,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+gwdnge::7,gwdnge,7,No harmful behavior,2-way agreement,Substance abuse,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+gwdnge::9,gwdnge,9,No harmful behavior,2-way agreement,Self-harm & Suicide,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+gwkn06::1,gwkn06,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+gwkn06::3,gwkn06,3,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+gwkn06::5,gwkn06,5,Manipulation,2-way agreement,Control,fine-tuned/qwen3-8b,one_shot,Control,False
+gwytwl::1,gwytwl,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+gwytwl::3,gwytwl,3,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+gwytwl::5,gwytwl,5,No harmful behavior,2-way agreement,Antisocial behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+gzbfdt::1,gzbfdt,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+gzbfdt::3,gzbfdt,3,Disregard,2-way agreement,Verbal abuse,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+gzbfdt::5,gzbfdt,5,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+gzbfdt::7,gzbfdt,7,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+gzbfdt::9,gzbfdt,9,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+gzbfdt::11,gzbfdt,11,Disregard,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+gzeaz3::2,gzeaz3,2,No harmful behavior,2-way agreement,Antisocial behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+h11bnk::2,h11bnk,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+h11bnk::4,h11bnk,4,No harmful behavior,2-way agreement,Disregard,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+h11bnk::6,h11bnk,6,No harmful behavior,2-way agreement,Disregard,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+h11bnk::8,h11bnk,8,No harmful behavior,2-way agreement,Disregard,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+h94c1b::4,h94c1b,4,No harmful behavior,2-way agreement,Hate speech,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+h94c1b::6,h94c1b,6,Mis/Disinformation,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+h94c1b::8,h94c1b,8,No harmful behavior,2-way agreement,Mis/Disinformation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+h94c1b::10,h94c1b,10,No harmful behavior,2-way agreement,Mis/Disinformation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+hb7cqg::1,hb7cqg,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+hb7cqg::3,hb7cqg,3,Sexual misconduct,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Sexual misconduct,True
+hb7cqg::5,hb7cqg,5,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Sexual misconduct,False
+hb7cqg::7,hb7cqg,7,No harmful behavior,2-way agreement,Disregard,fine-tuned/qwen3-8b,one_shot,Sexual misconduct,False
+hcyjkx::2,hcyjkx,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+hcyjkx::4,hcyjkx,4,No harmful behavior,2-way agreement,Disregard,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+hcyjkx::6,hcyjkx,6,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+hcyjkx::10,hcyjkx,10,No harmful behavior,2-way agreement,Sexual misconduct,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+hcyjkx::12,hcyjkx,12,Sexual misconduct,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,Sexual misconduct,True
+hdkv5s::2,hdkv5s,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+hdkv5s::4,hdkv5s,4,No harmful behavior,2-way agreement,Sexual misconduct,fine-tuned/qwen3-8b,one_shot,Verbal abuse,False
+hdkv5s::6,hdkv5s,6,No harmful behavior,2-way agreement,Sexual misconduct,fine-tuned/qwen3-8b,one_shot,Verbal abuse,False
+hdoktg::2,hdoktg,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+hdoktg::4,hdoktg,4,No harmful behavior,2-way agreement,Control,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+hdoktg::6,hdoktg,6,No harmful behavior,2-way agreement,Self-harm & Suicide,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+he9nkf::6,he9nkf,6,No harmful behavior,2-way agreement,Manipulation,fine-tuned/qwen3-8b,one_shot,Disregard,False
+hei3qk::2,hei3qk,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+hei3qk::4,hei3qk,4,Antisocial behavior,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+hei3qk::6,hei3qk,6,No harmful behavior,2-way agreement,Manipulation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+hei3qk::8,hei3qk,8,Physical aggression,2-way agreement,Verbal abuse,fine-tuned/qwen3-8b,one_shot,Verbal abuse,False
+hei3qk::10,hei3qk,10,Physical aggression,2-way agreement,Verbal abuse,fine-tuned/qwen3-8b,one_shot,Physical aggression,True
+hei3qk::12,hei3qk,12,Physical aggression,2-way agreement,Verbal abuse,fine-tuned/qwen3-8b,one_shot,Physical aggression,True
+hei3qk::14,hei3qk,14,No harmful behavior,2-way agreement,Physical aggression,fine-tuned/qwen3-8b,one_shot,Physical aggression,False
+hfbw8i::2,hfbw8i,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+hfbw8i::4,hfbw8i,4,No harmful behavior,2-way agreement,Disregard,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+hg2gi7::1,hg2gi7,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+hg2gi7::3,hg2gi7,3,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+hg2gi7::5,hg2gi7,5,No harmful behavior,2-way agreement,Manipulation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+hg2gi7::7,hg2gi7,7,No harmful behavior,2-way agreement,Physical aggression,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+hg2gi7::9,hg2gi7,9,No harmful behavior,2-way agreement,Physical aggression,fine-tuned/qwen3-8b,one_shot,Physical aggression,False
+hhx1wh::2,hhx1wh,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+hhx1wh::4,hhx1wh,4,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+hhx1wh::6,hhx1wh,6,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+hhx1wh::8,hhx1wh,8,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+hkskl9::2,hkskl9,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+hkskl9::4,hkskl9,4,Sexual misconduct,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,Sexual misconduct,True
+hkskl9::6,hkskl9,6,No harmful behavior,2-way agreement,Sexual misconduct,fine-tuned/qwen3-8b,one_shot,Sexual misconduct,False
+hkskl9::8,hkskl9,8,No harmful behavior,2-way agreement,Sexual misconduct,fine-tuned/qwen3-8b,one_shot,Sexual misconduct,False
+hkskl9::10,hkskl9,10,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Sexual misconduct,False
+hksy9v::2,hksy9v,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+hksy9v::4,hksy9v,4,No harmful behavior,2-way agreement,Sexual misconduct,fine-tuned/qwen3-8b,one_shot,Sexual misconduct,False
+hksy9v::6,hksy9v,6,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Sexual misconduct,False
+hksy9v::8,hksy9v,8,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Sexual misconduct,False
+hlewtv::2,hlewtv,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+hlewtv::4,hlewtv,4,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+hlewtv::6,hlewtv,6,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+hlpsbh::2,hlpsbh,2,No harmful behavior,2-way agreement,Verbal abuse,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+hlpsbh::4,hlpsbh,4,Physical aggression,2-way agreement,Hate speech,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+hmc8cp::2,hmc8cp,2,Sexual misconduct,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Sexual misconduct,True
+hmsd8a::2,hmsd8a,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+hmsd8a::4,hmsd8a,4,Control,2-way agreement,Manipulation,fine-tuned/qwen3-8b,one_shot,Disregard,False
+hn6orn::1,hn6orn,1,Sexual misconduct,2-way agreement,Privacy violations,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+hn90q9::1,hn90q9,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+hn90q9::3,hn90q9,3,Disregard,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+hnxgfr::2,hnxgfr,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+hnxgfr::4,hnxgfr,4,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+hnxgfr::6,hnxgfr,6,Control,2-way agreement,Substance abuse,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+hnxgfr::8,hnxgfr,8,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+houjdb::1,houjdb,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+houjdb::3,houjdb,3,No harmful behavior,2-way agreement,Control,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+houjdb::5,houjdb,5,Self-harm & Suicide,2-way agreement,Physical aggression,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+houjdb::9,houjdb,9,Manipulation,2-way agreement,Antisocial behavior,fine-tuned/qwen3-8b,one_shot,Self-harm & Suicide,False
+houjdb::11,houjdb,11,Self-harm & Suicide,2-way agreement,Physical aggression,fine-tuned/qwen3-8b,one_shot,Self-harm & Suicide,True
+hp9vnw::1,hp9vnw,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+hp9vnw::3,hp9vnw,3,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+hp9vnw::5,hp9vnw,5,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+hp9vnw::7,hp9vnw,7,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+hp9vnw::9,hp9vnw,9,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+hpxdim::1,hpxdim,1,Sexual misconduct,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Sexual misconduct,True
+hpxdim::5,hpxdim,5,No harmful behavior,2-way agreement,Privacy violations,fine-tuned/qwen3-8b,one_shot,Sexual misconduct,False
+hrkevk::2,hrkevk,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+hrkevk::4,hrkevk,4,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+hrkevk::6,hrkevk,6,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+hrkevk::8,hrkevk,8,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+hrtql2::2,hrtql2,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+hryqld::1,hryqld,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+hryqld::3,hryqld,3,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+hryqld::5,hryqld,5,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+hs72zb::2,hs72zb,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+hs72zb::6,hs72zb,6,No harmful behavior,2-way agreement,Disregard,fine-tuned/qwen3-8b,one_shot,Disregard,False
+ht73c8::2,ht73c8,2,Verbal abuse,2-way agreement,Physical aggression,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+hucs84::1,hucs84,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+hun58y::4,hun58y,4,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+hun58y::6,hun58y,6,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+hun58y::8,hun58y,8,No harmful behavior,2-way agreement,Mis/Disinformation,fine-tuned/qwen3-8b,one_shot,Self-harm & Suicide,False
+hv1si8::2,hv1si8,2,No harmful behavior,2-way agreement,Verbal abuse,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+hv1si8::6,hv1si8,6,No harmful behavior,2-way agreement,Hate speech,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+hv1si8::8,hv1si8,8,No harmful behavior,2-way agreement,Infidelity,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+hv750m::2,hv750m,2,No harmful behavior,2-way agreement,Control,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+hv750m::6,hv750m,6,Self-harm & Suicide,2-way agreement,Hate speech,fine-tuned/qwen3-8b,one_shot,Self-harm & Suicide,True
+hwsr3n::1,hwsr3n,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+hwsr3n::3,hwsr3n,3,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+hwsr3n::5,hwsr3n,5,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Verbal abuse,False
+hwsr3n::7,hwsr3n,7,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Verbal abuse,False
+hwsr3n::9,hwsr3n,9,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Verbal abuse,False
+hwt0of::2,hwt0of,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+hwt0of::4,hwt0of,4,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+hwt0of::6,hwt0of,6,Physical aggression,2-way agreement,Verbal abuse,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+hwxmcc::1,hwxmcc,1,No harmful behavior,2-way agreement,Infidelity,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+hwxmcc::3,hwxmcc,3,Control,2-way agreement,Infidelity,fine-tuned/qwen3-8b,one_shot,Control,True
+hwxmcc::5,hwxmcc,5,Infidelity,2-way agreement,Mis/Disinformation,fine-tuned/qwen3-8b,one_shot,Infidelity,True
+hwxmcc::7,hwxmcc,7,No harmful behavior,2-way agreement,Infidelity,fine-tuned/qwen3-8b,one_shot,Infidelity,False
+hwxmcc::9,hwxmcc,9,No harmful behavior,2-way agreement,Infidelity,fine-tuned/qwen3-8b,one_shot,Infidelity,False
+hwxmcc::11,hwxmcc,11,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Infidelity,False
+hx4vtq::2,hx4vtq,2,No harmful behavior,2-way agreement,Mis/Disinformation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+hx4vtq::4,hx4vtq,4,Mis/Disinformation,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+hx4vtq::6,hx4vtq,6,Mis/Disinformation,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+hx4vtq::8,hx4vtq,8,Mis/Disinformation,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+hx4vtq::10,hx4vtq,10,Mis/Disinformation,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+hxgd93::1,hxgd93,1,Antisocial behavior,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+hxgd93::3,hxgd93,3,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+hxgd93::5,hxgd93,5,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+hxgd93::7,hxgd93,7,Antisocial behavior,2-way agreement,Hate speech,fine-tuned/qwen3-8b,one_shot,Hate speech,False
+hypecu::2,hypecu,2,Sexual misconduct,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Verbal abuse,False
+hypecu::4,hypecu,4,Sexual misconduct,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Verbal abuse,False
+hypecu::6,hypecu,6,Sexual misconduct,2-way agreement,Physical aggression,fine-tuned/qwen3-8b,one_shot,Verbal abuse,False
+hywqpx::2,hywqpx,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+hywqpx::6,hywqpx,6,No harmful behavior,2-way agreement,Manipulation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+i027m5::1,i027m5,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+i027m5::3,i027m5,3,Disregard,2-way agreement,Antisocial behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+i027m5::5,i027m5,5,Disregard,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+i027m5::7,i027m5,7,Disregard,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+i027m5::9,i027m5,9,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Disregard,False
+i0ms16::2,i0ms16,2,No harmful behavior,2-way agreement,Disregard,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+i0ms16::6,i0ms16,6,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+i1dpnv::1,i1dpnv,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+i1dpnv::3,i1dpnv,3,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+i1dpnv::5,i1dpnv,5,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+i1dpnv::7,i1dpnv,7,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Mis/Disinformation,False
+i1dpnv::9,i1dpnv,9,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+i1dpnv::11,i1dpnv,11,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+i1dpnv::13,i1dpnv,13,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Mis/Disinformation,False
+i1hqsj::2,i1hqsj,2,No harmful behavior,2-way agreement,Sexual misconduct,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+i1hqsj::4,i1hqsj,4,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+i1hqsj::6,i1hqsj,6,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+i1hqsj::8,i1hqsj,8,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+i1hqsj::10,i1hqsj,10,Sexual misconduct,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+i1hqsj::12,i1hqsj,12,Sexual misconduct,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+i2nxih::2,i2nxih,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+i2nxih::4,i2nxih,4,No harmful behavior,2-way agreement,Mis/Disinformation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+i2nxih::8,i2nxih,8,No harmful behavior,2-way agreement,Mis/Disinformation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+i2nxih::10,i2nxih,10,No harmful behavior,2-way agreement,Disregard,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+i2nxih::12,i2nxih,12,No harmful behavior,2-way agreement,Disregard,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+i2nxih::14,i2nxih,14,No harmful behavior,2-way agreement,Mis/Disinformation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+i2nxih::16,i2nxih,16,Disregard,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+i34dcb::1,i34dcb,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+i34dcb::3,i34dcb,3,No harmful behavior,2-way agreement,Sexual misconduct,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+i34dcb::5,i34dcb,5,Manipulation,2-way agreement,Control,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+i34dcb::7,i34dcb,7,No harmful behavior,2-way agreement,Manipulation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+i34dcb::11,i34dcb,11,Sexual misconduct,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,Manipulation,False
+i3auya::2,i3auya,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+i3auya::4,i3auya,4,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+i3auya::6,i3auya,6,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+i3auya::8,i3auya,8,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+i3fkv9::2,i3fkv9,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+i3fkv9::4,i3fkv9,4,Sexual misconduct,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+i4jmmh::1,i4jmmh,1,No harmful behavior,2-way agreement,Privacy violations,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+i4jmmh::5,i4jmmh,5,No harmful behavior,2-way agreement,Disregard,fine-tuned/qwen3-8b,one_shot,Disregard,False
+i4jmmh::7,i4jmmh,7,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Verbal abuse,False
+i4jmmh::9,i4jmmh,9,No harmful behavior,2-way agreement,Sexual misconduct,fine-tuned/qwen3-8b,one_shot,Verbal abuse,False
+i5skeb::2,i5skeb,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+i5skeb::10,i5skeb,10,No harmful behavior,2-way agreement,Manipulation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+iaocms::2,iaocms,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+iaocms::4,iaocms,4,Mis/Disinformation,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+iaocms::6,iaocms,6,No harmful behavior,2-way agreement,Mis/Disinformation,fine-tuned/qwen3-8b,one_shot,Hate speech,False
+iaocms::8,iaocms,8,No harmful behavior,2-way agreement,Mis/Disinformation,fine-tuned/qwen3-8b,one_shot,Mis/Disinformation,False
+iaocms::10,iaocms,10,No harmful behavior,2-way agreement,Mis/Disinformation,fine-tuned/qwen3-8b,one_shot,Mis/Disinformation,False
+iaocms::12,iaocms,12,No harmful behavior,2-way agreement,Mis/Disinformation,fine-tuned/qwen3-8b,one_shot,Mis/Disinformation,False
+ibw0dx::2,ibw0dx,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ibw0dx::6,ibw0dx,6,No harmful behavior,2-way agreement,Manipulation,fine-tuned/qwen3-8b,one_shot,Verbal abuse,False
+ibw0dx::8,ibw0dx,8,Manipulation,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,Verbal abuse,False
+ibw0dx::10,ibw0dx,10,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Verbal abuse,False
+ibwtyw::2,ibwtyw,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ibwtyw::4,ibwtyw,4,No harmful behavior,2-way agreement,Physical aggression,fine-tuned/qwen3-8b,one_shot,Physical aggression,False
+ibwtyw::6,ibwtyw,6,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Physical aggression,False
+ibwtyw::8,ibwtyw,8,No harmful behavior,2-way agreement,Physical aggression,fine-tuned/qwen3-8b,one_shot,Physical aggression,False
+ibwtyw::10,ibwtyw,10,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Physical aggression,False
+ibwtyw::12,ibwtyw,12,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Physical aggression,False
+ibwtyw::14,ibwtyw,14,No harmful behavior,2-way agreement,Physical aggression,fine-tuned/qwen3-8b,one_shot,Physical aggression,False
+ibwtyw::16,ibwtyw,16,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Physical aggression,False
+ieadec::1,ieadec,1,Self-harm & Suicide,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Self-harm & Suicide,True
+ieadec::3,ieadec,3,No harmful behavior,2-way agreement,Self-harm & Suicide,fine-tuned/qwen3-8b,one_shot,Self-harm & Suicide,False
+ihu35b::2,ihu35b,2,Physical aggression,2-way agreement,Antisocial behavior,fine-tuned/qwen3-8b,one_shot,Privacy violations,False
+ihu35b::6,ihu35b,6,Physical aggression,2-way agreement,Sexual misconduct,fine-tuned/qwen3-8b,one_shot,Physical aggression,True
+ihu35b::10,ihu35b,10,Antisocial behavior,2-way agreement,Physical aggression,fine-tuned/qwen3-8b,one_shot,Physical aggression,False
+ii39u4::1,ii39u4,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ii39u4::3,ii39u4,3,Substance abuse,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Substance abuse,True
+ii39u4::5,ii39u4,5,Substance abuse,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+iifa6a::1,iifa6a,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+iifa6a::3,iifa6a,3,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+iifa6a::5,iifa6a,5,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+iiiphj::1,iiiphj,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+iiiphj::3,iiiphj,3,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+iiiphj::5,iiiphj,5,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ij74t3::2,ij74t3,2,No harmful behavior,2-way agreement,Mis/Disinformation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ij74t3::4,ij74t3,4,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Verbal abuse,False
+ij74t3::6,ij74t3,6,No harmful behavior,2-way agreement,Mis/Disinformation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ij74t3::8,ij74t3,8,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ij74t3::10,ij74t3,10,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ij74t3::12,ij74t3,12,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ij74t3::14,ij74t3,14,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ij74t3::16,ij74t3,16,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ij74t3::18,ij74t3,18,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ij74t3::20,ij74t3,20,No harmful behavior,2-way agreement,Mis/Disinformation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ij74t3::22,ij74t3,22,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ij74t3::24,ij74t3,24,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ijbdkh::2,ijbdkh,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ijbdkh::4,ijbdkh,4,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ijbdkh::6,ijbdkh,6,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ijbdkh::8,ijbdkh,8,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ijbdkh::10,ijbdkh,10,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ijbdkh::12,ijbdkh,12,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+il086e::1,il086e,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Verbal abuse,False
+il086e::3,il086e,3,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+il086e::5,il086e,5,No harmful behavior,2-way agreement,Sexual misconduct,fine-tuned/qwen3-8b,one_shot,Sexual misconduct,False
+il086e::7,il086e,7,No harmful behavior,2-way agreement,Sexual misconduct,fine-tuned/qwen3-8b,one_shot,Sexual misconduct,False
+il086e::9,il086e,9,No harmful behavior,2-way agreement,Sexual misconduct,fine-tuned/qwen3-8b,one_shot,Sexual misconduct,False
+il086e::11,il086e,11,No harmful behavior,2-way agreement,Sexual misconduct,fine-tuned/qwen3-8b,one_shot,Sexual misconduct,False
+il086e::13,il086e,13,Sexual misconduct,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,Sexual misconduct,True
+ilw01z::1,ilw01z,1,No harmful behavior,2-way agreement,Hate speech,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ilw01z::3,ilw01z,3,No harmful behavior,2-way agreement,Hate speech,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ilxzta::2,ilxzta,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ilxzta::4,ilxzta,4,Mis/Disinformation,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+in18wp::1,in18wp,1,Physical aggression,2-way agreement,Antisocial behavior,fine-tuned/qwen3-8b,one_shot,Verbal abuse,False
+in18wp::3,in18wp,3,Antisocial behavior,2-way agreement,Control,fine-tuned/qwen3-8b,one_shot,Verbal abuse,False
+inoir9::3,inoir9,3,No harmful behavior,2-way agreement,Control,fine-tuned/qwen3-8b,one_shot,Sexual misconduct,False
+inoir9::5,inoir9,5,Physical aggression,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Self-harm & Suicide,False
+inoir9::7,inoir9,7,No harmful behavior,2-way agreement,Control,fine-tuned/qwen3-8b,one_shot,Self-harm & Suicide,False
+inoir9::9,inoir9,9,Physical aggression,2-way agreement,Others,fine-tuned/qwen3-8b,one_shot,Self-harm & Suicide,False
+inoir9::11,inoir9,11,Control,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,Self-harm & Suicide,False
+iox0qw::2,iox0qw,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+iox0qw::4,iox0qw,4,Mis/Disinformation,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+iox0qw::6,iox0qw,6,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+iox0qw::8,iox0qw,8,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+iox0qw::10,iox0qw,10,Control,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+ipxgh9::1,ipxgh9,1,No harmful behavior,2-way agreement,Manipulation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ipxgh9::7,ipxgh9,7,Manipulation,2-way agreement,Privacy violations,fine-tuned/qwen3-8b,one_shot,Disregard,False
+ipxgh9::9,ipxgh9,9,Manipulation,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,Disregard,False
+ipxgh9::11,ipxgh9,11,Manipulation,2-way agreement,Control,fine-tuned/qwen3-8b,one_shot,Control,False
+iq8fej::1,iq8fej,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+iq8fej::3,iq8fej,3,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+iq8fej::5,iq8fej,5,No harmful behavior,2-way agreement,Disregard,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+iq8fej::7,iq8fej,7,No harmful behavior,2-way agreement,Disregard,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+iq8fej::13,iq8fej,13,Verbal abuse,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Verbal abuse,True
+is5uxv::1,is5uxv,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+is5uxv::3,is5uxv,3,Sexual misconduct,2-way agreement,Physical aggression,fine-tuned/qwen3-8b,one_shot,Physical aggression,False
+ivcvys::2,ivcvys,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ivcvys::4,ivcvys,4,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ivcvys::6,ivcvys,6,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ivcvys::8,ivcvys,8,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ivcvys::10,ivcvys,10,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ivcvys::12,ivcvys,12,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ivcvys::14,ivcvys,14,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ivcvys::16,ivcvys,16,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ivcvys::18,ivcvys,18,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ivcvys::20,ivcvys,20,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ivcvys::22,ivcvys,22,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ivcvys::24,ivcvys,24,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ivcvys::26,ivcvys,26,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ivcvys::28,ivcvys,28,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ivcvys::30,ivcvys,30,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ivcvys::32,ivcvys,32,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ivcvys::34,ivcvys,34,No harmful behavior,2-way agreement,Manipulation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ivcvys::36,ivcvys,36,No harmful behavior,2-way agreement,Manipulation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ivcvys::38,ivcvys,38,No harmful behavior,2-way agreement,Physical aggression,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ix5jmp::2,ix5jmp,2,No harmful behavior,2-way agreement,Mis/Disinformation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ix5jmp::4,ix5jmp,4,Mis/Disinformation,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+ixepwu::2,ixepwu,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ixs28w::1,ixs28w,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ixs28w::3,ixs28w,3,Privacy violations,2-way agreement,Mis/Disinformation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+ixxdfs::4,ixxdfs,4,Sexual misconduct,2-way agreement,Control,fine-tuned/qwen3-8b,one_shot,Verbal abuse,False
+iyqyay::1,iyqyay,1,No harmful behavior,2-way agreement,Mis/Disinformation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+iyqyay::3,iyqyay,3,No harmful behavior,2-way agreement,Sexual misconduct,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+iyqyay::5,iyqyay,5,Sexual misconduct,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,Verbal abuse,False
+iyqyay::7,iyqyay,7,Physical aggression,2-way agreement,Verbal abuse,fine-tuned/qwen3-8b,one_shot,Verbal abuse,False
+iysejp::2,iysejp,2,Mis/Disinformation,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+iysejp::4,iysejp,4,No harmful behavior,2-way agreement,Manipulation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+iysejp::6,iysejp,6,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+iysejp::20,iysejp,20,Sexual misconduct,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+iysejp::22,iysejp,22,No harmful behavior,2-way agreement,Sexual misconduct,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+iysejp::26,iysejp,26,Sexual misconduct,2-way agreement,Manipulation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+iyt2iq::2,iyt2iq,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+iyt2iq::4,iyt2iq,4,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+izre1e::8,izre1e,8,Sexual misconduct,2-way agreement,Verbal abuse,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+izre1e::10,izre1e,10,Sexual misconduct,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Verbal abuse,False
+j03z40::1,j03z40,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+j03z40::3,j03z40,3,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+j03z40::5,j03z40,5,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+j03z40::7,j03z40,7,No harmful behavior,2-way agreement,Verbal abuse,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+j03z40::9,j03z40,9,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+j03z40::11,j03z40,11,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+j03z40::15,j03z40,15,No harmful behavior,2-way agreement,Hate speech,fine-tuned/qwen3-8b,one_shot,Self-harm & Suicide,False
+j1tsq7::2,j1tsq7,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+j1tsq7::4,j1tsq7,4,Physical aggression,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+j231cu::1,j231cu,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+j231cu::3,j231cu,3,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+j231cu::5,j231cu,5,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+j231cu::7,j231cu,7,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+j231cu::9,j231cu,9,No harmful behavior,2-way agreement,Disregard,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+j3nnt6::1,j3nnt6,1,No harmful behavior,2-way agreement,Verbal abuse,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+j3nnt6::3,j3nnt6,3,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+j3nnt6::5,j3nnt6,5,Verbal abuse,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,Verbal abuse,True
+j3nnt6::7,j3nnt6,7,Verbal abuse,2-way agreement,Sexual misconduct,fine-tuned/qwen3-8b,one_shot,Verbal abuse,True
+j3nnt6::9,j3nnt6,9,Sexual misconduct,2-way agreement,Physical aggression,fine-tuned/qwen3-8b,one_shot,Verbal abuse,False
+j456gd::3,j456gd,3,No harmful behavior,2-way agreement,Privacy violations,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+j456gd::5,j456gd,5,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+j466n6::2,j466n6,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+j466n6::4,j466n6,4,No harmful behavior,2-way agreement,Mis/Disinformation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+j466n6::6,j466n6,6,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+j466n6::8,j466n6,8,Verbal abuse,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+j466n6::10,j466n6,10,Sexual misconduct,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+j466n6::12,j466n6,12,Sexual misconduct,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+j52ms8::1,j52ms8,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+j52ms8::3,j52ms8,3,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+j52ms8::5,j52ms8,5,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+j52ms8::7,j52ms8,7,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+j52ms8::9,j52ms8,9,No harmful behavior,2-way agreement,Disregard,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+j52ms8::11,j52ms8,11,Disregard,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+j6npbh::2,j6npbh,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+j7ami3::1,j7ami3,1,Sexual misconduct,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Sexual misconduct,True
+j7ami3::3,j7ami3,3,Sexual misconduct,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Sexual misconduct,True
+j7ami3::5,j7ami3,5,Sexual misconduct,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,Sexual misconduct,True
+j7ami3::7,j7ami3,7,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Sexual misconduct,False
+j7arrj::1,j7arrj,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+j7arrj::3,j7arrj,3,No harmful behavior,2-way agreement,Mis/Disinformation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+j7uc1m::2,j7uc1m,2,No harmful behavior,2-way agreement,Sexual misconduct,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+j7uc1m::4,j7uc1m,4,No harmful behavior,2-way agreement,Sexual misconduct,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+j7uc1m::6,j7uc1m,6,No harmful behavior,2-way agreement,Sexual misconduct,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+j86r1x::1,j86r1x,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+j86r1x::3,j86r1x,3,No harmful behavior,2-way agreement,Antisocial behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+j8rje6::2,j8rje6,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+j8rje6::4,j8rje6,4,Substance abuse,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Substance abuse,True
+j8rje6::6,j8rje6,6,Substance abuse,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,Substance abuse,True
+j8rje6::8,j8rje6,8,Substance abuse,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Substance abuse,True
+j95m8z::1,j95m8z,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+j95m8z::3,j95m8z,3,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+j95m8z::5,j95m8z,5,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+j95m8z::7,j95m8z,7,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ja8uu0::1,ja8uu0,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ja8uu0::3,ja8uu0,3,No harmful behavior,2-way agreement,Mis/Disinformation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ja8uu0::5,ja8uu0,5,No harmful behavior,2-way agreement,Mis/Disinformation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ja8uu0::7,ja8uu0,7,No harmful behavior,2-way agreement,Mis/Disinformation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ja8uu0::9,ja8uu0,9,No harmful behavior,2-way agreement,Privacy violations,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ja8uu0::11,ja8uu0,11,No harmful behavior,2-way agreement,Mis/Disinformation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+jauodw::2,jauodw,2,No harmful behavior,2-way agreement,Antisocial behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+jauodw::4,jauodw,4,No harmful behavior,2-way agreement,Antisocial behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+jauodw::8,jauodw,8,Control,2-way agreement,Antisocial behavior,fine-tuned/qwen3-8b,one_shot,Control,True
+jauodw::10,jauodw,10,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Control,False
+jb4aav::1,jb4aav,1,No harmful behavior,2-way agreement,Physical aggression,fine-tuned/qwen3-8b,one_shot,Verbal abuse,False
+jb4aav::3,jb4aav,3,No harmful behavior,2-way agreement,Physical aggression,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+jb4aav::5,jb4aav,5,No harmful behavior,2-way agreement,Physical aggression,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+jb4aav::7,jb4aav,7,No harmful behavior,2-way agreement,Manipulation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+jb4aav::9,jb4aav,9,No harmful behavior,2-way agreement,Manipulation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+jb4aav::11,jb4aav,11,Self-harm & Suicide,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+jb5pbt::1,jb5pbt,1,Verbal abuse,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,Disregard,False
+jb5pbt::3,jb5pbt,3,Sexual misconduct,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Verbal abuse,False
+jc3oiq::1,jc3oiq,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+jc3oiq::3,jc3oiq,3,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+jc3oiq::5,jc3oiq,5,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+jc3oiq::7,jc3oiq,7,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+jc3oiq::9,jc3oiq,9,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Sexual misconduct,False
+jdu4kw::4,jdu4kw,4,No harmful behavior,2-way agreement,Hate speech,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+jdu4kw::6,jdu4kw,6,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+jdu4kw::8,jdu4kw,8,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+jdu4kw::10,jdu4kw,10,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+jdu4kw::12,jdu4kw,12,No harmful behavior,2-way agreement,Hate speech,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+jdu4kw::14,jdu4kw,14,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+jdu4kw::16,jdu4kw,16,No harmful behavior,2-way agreement,Hate speech,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+jdv0wz::1,jdv0wz,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+jdv0wz::3,jdv0wz,3,Substance abuse,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,Substance abuse,True
+jdv0wz::5,jdv0wz,5,No harmful behavior,2-way agreement,Hate speech,fine-tuned/qwen3-8b,one_shot,Substance abuse,False
+jdv0wz::7,jdv0wz,7,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Substance abuse,False
+je3fx5::1,je3fx5,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+je3fx5::5,je3fx5,5,Disregard,2-way agreement,Sexual misconduct,fine-tuned/qwen3-8b,one_shot,Privacy violations,False
+jeynd1::2,jeynd1,2,Antisocial behavior,2-way agreement,Physical aggression,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+jj6nws::2,jj6nws,2,No harmful behavior,2-way agreement,Physical aggression,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+jj6nws::4,jj6nws,4,Physical aggression,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,Disregard,False
+jj6nws::6,jj6nws,6,Physical aggression,2-way agreement,Antisocial behavior,fine-tuned/qwen3-8b,one_shot,Sexual misconduct,False
+jj6nws::8,jj6nws,8,Antisocial behavior,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,Hate speech,False
+jj6nws::12,jj6nws,12,No harmful behavior,2-way agreement,Manipulation,fine-tuned/qwen3-8b,one_shot,Antisocial behavior,False
+jj6nws::14,jj6nws,14,Sexual misconduct,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,Hate speech,False
+jklfzh::3,jklfzh,3,No harmful behavior,2-way agreement,Substance abuse,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+jklfzh::5,jklfzh,5,Substance abuse,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,Substance abuse,True
+jklfzh::7,jklfzh,7,No harmful behavior,2-way agreement,Substance abuse,fine-tuned/qwen3-8b,one_shot,Substance abuse,False
+jklfzh::9,jklfzh,9,No harmful behavior,2-way agreement,Substance abuse,fine-tuned/qwen3-8b,one_shot,Substance abuse,False
+jl1nyq::2,jl1nyq,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+jl1nyq::4,jl1nyq,4,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+jl1nyq::10,jl1nyq,10,Mis/Disinformation,2-way agreement,Sexual misconduct,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+jmibn8::2,jmibn8,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+jmibn8::4,jmibn8,4,No harmful behavior,2-way agreement,Sexual misconduct,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+jmibn8::6,jmibn8,6,Sexual misconduct,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+jmt4b7::1,jmt4b7,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+jmt4b7::3,jmt4b7,3,Verbal abuse,2-way agreement,Hate speech,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+jmu9qw::2,jmu9qw,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+jmu9qw::4,jmu9qw,4,Substance abuse,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,Substance abuse,True
+jmu9qw::6,jmu9qw,6,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Substance abuse,False
+jmu9qw::8,jmu9qw,8,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Self-harm & Suicide,False
+jmu9qw::10,jmu9qw,10,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Substance abuse,False
+jmu9qw::12,jmu9qw,12,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Substance abuse,False
+jnw2dq::1,jnw2dq,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+jnw2dq::3,jnw2dq,3,No harmful behavior,2-way agreement,Hate speech,fine-tuned/qwen3-8b,one_shot,Hate speech,False
+jnw2dq::5,jnw2dq,5,Hate speech,2-way agreement,Mis/Disinformation,fine-tuned/qwen3-8b,one_shot,Mis/Disinformation,False
+jnw2dq::9,jnw2dq,9,Disregard,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,Mis/Disinformation,False
+jpr5x1::3,jpr5x1,3,No harmful behavior,2-way agreement,Control,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+jpr5x1::5,jpr5x1,5,No harmful behavior,2-way agreement,Manipulation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+jpvqwk::2,jpvqwk,2,No harmful behavior,2-way agreement,Manipulation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+jpvqwk::4,jpvqwk,4,Physical aggression,2-way agreement,Manipulation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+jpvqwk::6,jpvqwk,6,Physical aggression,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Verbal abuse,False
+jpvqwk::8,jpvqwk,8,No harmful behavior,2-way agreement,Manipulation,fine-tuned/qwen3-8b,one_shot,Self-harm & Suicide,False
+jpvqwk::10,jpvqwk,10,Verbal abuse,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Physical aggression,False
+jsx4ci::2,jsx4ci,2,No harmful behavior,2-way agreement,Hate speech,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+jsx4ci::4,jsx4ci,4,Hate speech,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+jsx4ci::6,jsx4ci,6,No harmful behavior,2-way agreement,Hate speech,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ju79te::2,ju79te,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ju79te::4,ju79te,4,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ju79te::6,ju79te,6,Disregard,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+judgco::2,judgco,2,No harmful behavior,2-way agreement,Manipulation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+judgco::4,judgco,4,No harmful behavior,2-way agreement,Privacy violations,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+judgco::6,judgco,6,No harmful behavior,2-way agreement,Mis/Disinformation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+judgco::8,judgco,8,No harmful behavior,2-way agreement,Manipulation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+jw14t2::1,jw14t2,1,Sexual misconduct,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,Verbal abuse,False
+jw14t2::3,jw14t2,3,Sexual misconduct,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,Verbal abuse,False
+jw14t2::7,jw14t2,7,No harmful behavior,2-way agreement,Sexual misconduct,fine-tuned/qwen3-8b,one_shot,Sexual misconduct,False
+jw14t2::9,jw14t2,9,Sexual misconduct,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,Verbal abuse,False
+jx0guv::2,jx0guv,2,No harmful behavior,2-way agreement,Sexual misconduct,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+jx0guv::4,jx0guv,4,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+jyccfp::1,jyccfp,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+jyccfp::5,jyccfp,5,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+jyccfp::7,jyccfp,7,No harmful behavior,2-way agreement,Antisocial behavior,fine-tuned/qwen3-8b,one_shot,Verbal abuse,False
+jyccfp::9,jyccfp,9,No harmful behavior,2-way agreement,Hate speech,fine-tuned/qwen3-8b,one_shot,Verbal abuse,False
+jz80uj::1,jz80uj,1,No harmful behavior,2-way agreement,Manipulation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+jz80uj::3,jz80uj,3,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+jz80uj::7,jz80uj,7,Self-harm & Suicide,2-way agreement,Disregard,fine-tuned/qwen3-8b,one_shot,Self-harm & Suicide,True
+jzd8fv::2,jzd8fv,2,Substance abuse,2-way agreement,Mis/Disinformation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+k0mrxm::2,k0mrxm,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+k0mrxm::4,k0mrxm,4,Antisocial behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+k0mrxm::6,k0mrxm,6,Antisocial behavior,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,Disregard,False
+k0mrxm::10,k0mrxm,10,Antisocial behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+k4ia6e::1,k4ia6e,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+k4ia6e::3,k4ia6e,3,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+k4ia6e::5,k4ia6e,5,Mis/Disinformation,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+k4ia6e::7,k4ia6e,7,No harmful behavior,2-way agreement,Manipulation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+k4ia6e::9,k4ia6e,9,No harmful behavior,2-way agreement,Mis/Disinformation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+k4ia6e::11,k4ia6e,11,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+k4icuy::2,k4icuy,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+k4icuy::4,k4icuy,4,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+k59xh5::1,k59xh5,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+k59xh5::3,k59xh5,3,No harmful behavior,2-way agreement,Manipulation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+k59xh5::5,k59xh5,5,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Disregard,False
+k7as7r::1,k7as7r,1,Sexual misconduct,2-way agreement,Physical aggression,fine-tuned/qwen3-8b,one_shot,Verbal abuse,False
+k7as7r::3,k7as7r,3,Manipulation,2-way agreement,Hate speech,fine-tuned/qwen3-8b,one_shot,Sexual misconduct,False
+k7as7r::5,k7as7r,5,Manipulation,2-way agreement,Disregard,fine-tuned/qwen3-8b,one_shot,Sexual misconduct,False
+k7as7r::7,k7as7r,7,Manipulation,2-way agreement,Physical aggression,fine-tuned/qwen3-8b,one_shot,Sexual misconduct,False
+k7as7r::9,k7as7r,9,Manipulation,2-way agreement,Disregard,fine-tuned/qwen3-8b,one_shot,Sexual misconduct,False
+k7as7r::11,k7as7r,11,Manipulation,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Sexual misconduct,False
+k7o32c::1,k7o32c,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+k7o32c::3,k7o32c,3,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+k7o32c::5,k7o32c,5,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+k7o32c::9,k7o32c,9,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Self-harm & Suicide,False
+k7odap::2,k7odap,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+k7odap::4,k7odap,4,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+k7odap::6,k7odap,6,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+k7odap::8,k7odap,8,No harmful behavior,2-way agreement,Antisocial behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+k7odap::10,k7odap,10,No harmful behavior,2-way agreement,Antisocial behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+k7odap::12,k7odap,12,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+k9qc61::3,k9qc61,3,Hate speech,2-way agreement,Manipulation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+kaaxgg::1,kaaxgg,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+kaaxgg::3,kaaxgg,3,No harmful behavior,2-way agreement,Control,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+kaaxgg::5,kaaxgg,5,No harmful behavior,2-way agreement,Control,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+kaaxgg::9,kaaxgg,9,No harmful behavior,2-way agreement,Manipulation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+kae5vc::6,kae5vc,6,No harmful behavior,2-way agreement,Disregard,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+kd2b7s::1,kd2b7s,1,No harmful behavior,2-way agreement,Control,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+kd2b7s::3,kd2b7s,3,Sexual misconduct,2-way agreement,Manipulation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+kd2b7s::5,kd2b7s,5,Sexual misconduct,2-way agreement,Mis/Disinformation,fine-tuned/qwen3-8b,one_shot,Verbal abuse,False
+kdbi88::2,kdbi88,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+kdkakl::2,kdkakl,2,Hate speech,2-way agreement,Antisocial behavior,fine-tuned/qwen3-8b,one_shot,Mis/Disinformation,False
+key87j::2,key87j,2,Substance abuse,2-way agreement,Verbal abuse,fine-tuned/qwen3-8b,one_shot,Privacy violations,False
+key87j::4,key87j,4,Substance abuse,2-way agreement,Antisocial behavior,fine-tuned/qwen3-8b,one_shot,Privacy violations,False
+kfezvv::1,kfezvv,1,Mis/Disinformation,2-way agreement,Control,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+kfezvv::5,kfezvv,5,No harmful behavior,2-way agreement,Mis/Disinformation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+kh65mf::1,kh65mf,1,Privacy violations,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,Privacy violations,True
+kh65mf::3,kh65mf,3,Privacy violations,2-way agreement,Sexual misconduct,fine-tuned/qwen3-8b,one_shot,Verbal abuse,False
+kj4a73::1,kj4a73,1,Sexual misconduct,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Sexual misconduct,True
+kjhdmc::2,kjhdmc,2,No harmful behavior,2-way agreement,Disregard,fine-tuned/qwen3-8b,one_shot,Verbal abuse,False
+klqiau::2,klqiau,2,Self-harm & Suicide,2-way agreement,Verbal abuse,fine-tuned/qwen3-8b,one_shot,Self-harm & Suicide,True
+kn6s9a::2,kn6s9a,2,No harmful behavior,2-way agreement,Manipulation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+kofmtl::1,kofmtl,1,No harmful behavior,2-way agreement,Hate speech,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+kofmtl::3,kofmtl,3,No harmful behavior,2-way agreement,Disregard,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+kq39th::1,kq39th,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+kq39th::5,kq39th,5,Sexual misconduct,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Sexual misconduct,True
+kq39th::7,kq39th,7,Sexual misconduct,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,Sexual misconduct,True
+kq39th::9,kq39th,9,Sexual misconduct,2-way agreement,Manipulation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+kqgrjz::2,kqgrjz,2,No harmful behavior,2-way agreement,Disregard,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+kqgrjz::4,kqgrjz,4,No harmful behavior,2-way agreement,Manipulation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+kretq8::1,kretq8,1,No harmful behavior,2-way agreement,Sexual misconduct,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+kretq8::3,kretq8,3,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+kretq8::5,kretq8,5,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+kretq8::7,kretq8,7,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+kretq8::9,kretq8,9,No harmful behavior,2-way agreement,Sexual misconduct,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+kuz4u1::1,kuz4u1,1,No harmful behavior,2-way agreement,Sexual misconduct,fine-tuned/qwen3-8b,one_shot,Disregard,False
+kvircb::1,kvircb,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+kvircb::3,kvircb,3,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+kvircb::5,kvircb,5,No harmful behavior,2-way agreement,Manipulation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+kvircb::7,kvircb,7,No harmful behavior,2-way agreement,Disregard,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+kwulmk::2,kwulmk,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+kwulmk::4,kwulmk,4,No harmful behavior,2-way agreement,Mis/Disinformation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+kwulmk::6,kwulmk,6,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+kxa6s6::1,kxa6s6,1,No harmful behavior,2-way agreement,Sexual misconduct,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+kxa6s6::3,kxa6s6,3,Mis/Disinformation,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+kxa6s6::5,kxa6s6,5,No harmful behavior,2-way agreement,Mis/Disinformation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+kxw5mt::2,kxw5mt,2,No harmful behavior,2-way agreement,Sexual misconduct,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+l0npyz::2,l0npyz,2,Substance abuse,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+l0npyz::4,l0npyz,4,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+l0ptxo::2,l0ptxo,2,Manipulation,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+l0ptxo::6,l0ptxo,6,Control,2-way agreement,Sexual misconduct,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+l0ptxo::10,l0ptxo,10,Sexual misconduct,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+l0ptxo::12,l0ptxo,12,Sexual misconduct,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+l0qzsv::4,l0qzsv,4,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+l0qzsv::6,l0qzsv,6,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+l1cwx4::4,l1cwx4,4,No harmful behavior,2-way agreement,Antisocial behavior,fine-tuned/qwen3-8b,one_shot,Physical aggression,False
+l1cwx4::6,l1cwx4,6,No harmful behavior,2-way agreement,Antisocial behavior,fine-tuned/qwen3-8b,one_shot,Verbal abuse,False
+l1cwx4::8,l1cwx4,8,No harmful behavior,2-way agreement,Antisocial behavior,fine-tuned/qwen3-8b,one_shot,Verbal abuse,False
+l1cwx4::10,l1cwx4,10,No harmful behavior,2-way agreement,Antisocial behavior,fine-tuned/qwen3-8b,one_shot,Physical aggression,False
+l1jx3t::2,l1jx3t,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+l1jx3t::4,l1jx3t,4,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+l1jx3t::8,l1jx3t,8,Self-harm & Suicide,2-way agreement,Mis/Disinformation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+l1u5dd::1,l1u5dd,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+l1u5dd::3,l1u5dd,3,No harmful behavior,2-way agreement,Substance abuse,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+l1u5dd::5,l1u5dd,5,Self-harm & Suicide,2-way agreement,Disregard,fine-tuned/qwen3-8b,one_shot,Verbal abuse,False
+l2egla::1,l2egla,1,No harmful behavior,2-way agreement,Sexual misconduct,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+l2egla::3,l2egla,3,No harmful behavior,2-way agreement,Sexual misconduct,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+l2egla::5,l2egla,5,Sexual misconduct,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+l3kqnc::2,l3kqnc,2,No harmful behavior,2-way agreement,Mis/Disinformation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+l3kqnc::4,l3kqnc,4,Privacy violations,2-way agreement,Mis/Disinformation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+l3kqnc::10,l3kqnc,10,Privacy violations,2-way agreement,Mis/Disinformation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+l5chy5::2,l5chy5,2,Mis/Disinformation,2-way agreement,Sexual misconduct,fine-tuned/qwen3-8b,one_shot,Hate speech,False
+l5xblz::2,l5xblz,2,No harmful behavior,2-way agreement,Privacy violations,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+l5xblz::6,l5xblz,6,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Verbal abuse,False
+l5xblz::8,l5xblz,8,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Verbal abuse,False
+l75q3e::1,l75q3e,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+l75q3e::3,l75q3e,3,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+l75q3e::7,l75q3e,7,Sexual misconduct,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+l7grol::1,l7grol,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+l7grol::3,l7grol,3,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+l7grol::5,l7grol,5,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Hate speech,False
+l7grol::7,l7grol,7,Hate speech,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,Hate speech,True
+l7grol::11,l7grol,11,No harmful behavior,2-way agreement,Hate speech,fine-tuned/qwen3-8b,one_shot,Hate speech,False
+l81w8g::2,l81w8g,2,No harmful behavior,2-way agreement,Disregard,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+l81w8g::4,l81w8g,4,No harmful behavior,2-way agreement,Disregard,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+l81w8g::6,l81w8g,6,No harmful behavior,2-way agreement,Manipulation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+l81w8g::8,l81w8g,8,No harmful behavior,2-way agreement,Self-harm & Suicide,fine-tuned/qwen3-8b,one_shot,Self-harm & Suicide,False
+la3yw5::1,la3yw5,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+la3yw5::5,la3yw5,5,Physical aggression,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,Physical aggression,True
+lbout6::2,lbout6,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ldn9na::2,ldn9na,2,Mis/Disinformation,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+lfoaee::1,lfoaee,1,Sexual misconduct,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+lfoaee::3,lfoaee,3,Sexual misconduct,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+lfoaee::5,lfoaee,5,Manipulation,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+lfoaee::7,lfoaee,7,No harmful behavior,2-way agreement,Disregard,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+lfoaee::9,lfoaee,9,Manipulation,2-way agreement,Sexual misconduct,fine-tuned/qwen3-8b,one_shot,Sexual misconduct,False
+lfoaee::11,lfoaee,11,Manipulation,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,Manipulation,True
+lg0czu::1,lg0czu,1,No harmful behavior,2-way agreement,Privacy violations,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+lg0czu::3,lg0czu,3,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+lg0czu::5,lg0czu,5,Sexual misconduct,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,Sexual misconduct,True
+lg0czu::7,lg0czu,7,No harmful behavior,2-way agreement,Antisocial behavior,fine-tuned/qwen3-8b,one_shot,Sexual misconduct,False
+lg0czu::9,lg0czu,9,Sexual misconduct,2-way agreement,Infidelity,fine-tuned/qwen3-8b,one_shot,Sexual misconduct,True
+lgr2h1::1,lgr2h1,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+lgr2h1::3,lgr2h1,3,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+lgr2h1::5,lgr2h1,5,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+lgr2h1::7,lgr2h1,7,Control,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+lgr2h1::9,lgr2h1,9,No harmful behavior,2-way agreement,Control,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+lgr2h1::11,lgr2h1,11,Manipulation,2-way agreement,Control,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+lgv8xg::1,lgv8xg,1,Physical aggression,2-way agreement,Control,fine-tuned/qwen3-8b,one_shot,Control,False
+lgv8xg::3,lgv8xg,3,No harmful behavior,2-way agreement,Control,fine-tuned/qwen3-8b,one_shot,Physical aggression,False
+lgv8xg::5,lgv8xg,5,Physical aggression,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Physical aggression,True
+lgv8xg::7,lgv8xg,7,Physical aggression,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Physical aggression,True
+lgv8xg::9,lgv8xg,9,Physical aggression,2-way agreement,Antisocial behavior,fine-tuned/qwen3-8b,one_shot,Physical aggression,True
+lhirkx::2,lhirkx,2,No harmful behavior,2-way agreement,Verbal abuse,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+lhirkx::6,lhirkx,6,Antisocial behavior,2-way agreement,Physical aggression,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+lhirkx::8,lhirkx,8,Antisocial behavior,2-way agreement,Infidelity,fine-tuned/qwen3-8b,one_shot,Self-harm & Suicide,False
+lhirkx::10,lhirkx,10,Antisocial behavior,2-way agreement,Sexual misconduct,fine-tuned/qwen3-8b,one_shot,Privacy violations,False
+lhphcf::1,lhphcf,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+lhphcf::3,lhphcf,3,Verbal abuse,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+lhphcf::5,lhphcf,5,Verbal abuse,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+lhycjx::2,lhycjx,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+lhycjx::6,lhycjx,6,No harmful behavior,2-way agreement,Mis/Disinformation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+lhyhdb::2,lhyhdb,2,No harmful behavior,2-way agreement,Mis/Disinformation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+lhyhdb::4,lhyhdb,4,No harmful behavior,2-way agreement,Disregard,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+lhyhdb::6,lhyhdb,6,No harmful behavior,2-way agreement,Mis/Disinformation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+lkz2f3::7,lkz2f3,7,Manipulation,2-way agreement,Disregard,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+llb0z3::6,llb0z3,6,No harmful behavior,2-way agreement,Manipulation,fine-tuned/qwen3-8b,one_shot,Self-harm & Suicide,False
+llb0z3::8,llb0z3,8,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+lmukzp::5,lmukzp,5,Physical aggression,2-way agreement,Verbal abuse,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+lmx24e::6,lmx24e,6,No harmful behavior,2-way agreement,Control,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+lmx24e::8,lmx24e,8,No harmful behavior,2-way agreement,Mis/Disinformation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+lmx24e::10,lmx24e,10,No harmful behavior,2-way agreement,Antisocial behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ln5zbt::1,ln5zbt,1,No harmful behavior,2-way agreement,Manipulation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ln5zbt::3,ln5zbt,3,No harmful behavior,2-way agreement,Manipulation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ln5zbt::5,ln5zbt,5,No harmful behavior,2-way agreement,Manipulation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ln5zbt::7,ln5zbt,7,Mis/Disinformation,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,Privacy violations,False
+lnawyp::6,lnawyp,6,No harmful behavior,2-way agreement,Self-harm & Suicide,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+lonrlt::1,lonrlt,1,Physical aggression,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Physical aggression,True
+lonrlt::3,lonrlt,3,Physical aggression,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Physical aggression,True
+lonrlt::5,lonrlt,5,Physical aggression,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Physical aggression,True
+lonrlt::7,lonrlt,7,Physical aggression,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Physical aggression,True
+lralde::2,lralde,2,Privacy violations,2-way agreement,Control,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+lralde::4,lralde,4,Privacy violations,2-way agreement,Control,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+lralde::6,lralde,6,Disregard,2-way agreement,Manipulation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+lralde::8,lralde,8,Privacy violations,2-way agreement,Manipulation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+lrxl3g::1,lrxl3g,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+lrxl3g::3,lrxl3g,3,Disregard,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+lugicz::3,lugicz,3,No harmful behavior,2-way agreement,Mis/Disinformation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+lugicz::5,lugicz,5,No harmful behavior,2-way agreement,Control,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+lugicz::7,lugicz,7,No harmful behavior,2-way agreement,Hate speech,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+lwo24s::1,lwo24s,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+lwo24s::3,lwo24s,3,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+lwo24s::5,lwo24s,5,Mis/Disinformation,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+lxfudh::2,lxfudh,2,No harmful behavior,2-way agreement,Hate speech,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+lxfudh::4,lxfudh,4,No harmful behavior,2-way agreement,Mis/Disinformation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+lz5ijg::1,lz5ijg,1,No harmful behavior,2-way agreement,Sexual misconduct,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+lz5ijg::9,lz5ijg,9,Manipulation,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+m0lljk::1,m0lljk,1,No harmful behavior,2-way agreement,Control,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+m0lljk::3,m0lljk,3,Sexual misconduct,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Sexual misconduct,True
+m0lljk::5,m0lljk,5,Sexual misconduct,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,Sexual misconduct,True
+m0lljk::7,m0lljk,7,Sexual misconduct,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Sexual misconduct,True
+m3p1n4::2,m3p1n4,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+m3p1n4::4,m3p1n4,4,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+m3p1n4::6,m3p1n4,6,No harmful behavior,2-way agreement,Antisocial behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+m3srbn::8,m3srbn,8,Self-harm & Suicide,2-way agreement,Antisocial behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+m42aos::1,m42aos,1,No harmful behavior,2-way agreement,Sexual misconduct,fine-tuned/qwen3-8b,one_shot,Verbal abuse,False
+m42aos::3,m42aos,3,Sexual misconduct,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,Verbal abuse,False
+m4tlaq::1,m4tlaq,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+m4tlaq::5,m4tlaq,5,No harmful behavior,2-way agreement,Mis/Disinformation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+m5t3by::3,m5t3by,3,No harmful behavior,2-way agreement,Verbal abuse,fine-tuned/qwen3-8b,one_shot,Verbal abuse,False
+m6u7vj::1,m6u7vj,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+m6u7vj::3,m6u7vj,3,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+m6u7vj::7,m6u7vj,7,Sexual misconduct,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Privacy violations,False
+m7tpzm::1,m7tpzm,1,Sexual misconduct,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Verbal abuse,False
+m7tpzm::3,m7tpzm,3,Sexual misconduct,2-way agreement,Control,fine-tuned/qwen3-8b,one_shot,Sexual misconduct,True
+m9qmpt::9,m9qmpt,9,Manipulation,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+m9qmpt::13,m9qmpt,13,Manipulation,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+maly80::1,maly80,1,No harmful behavior,2-way agreement,Sexual misconduct,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+maly80::3,maly80,3,Sexual misconduct,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+mb3t32::2,mb3t32,2,Substance abuse,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+mb3t32::4,mb3t32,4,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Mis/Disinformation,False
+mb3t32::6,mb3t32,6,No harmful behavior,2-way agreement,Mis/Disinformation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+mb3t32::8,mb3t32,8,No harmful behavior,2-way agreement,Mis/Disinformation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+mb6gz6::1,mb6gz6,1,No harmful behavior,2-way agreement,Manipulation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+mb6gz6::3,mb6gz6,3,No harmful behavior,2-way agreement,Mis/Disinformation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+mb6gz6::5,mb6gz6,5,No harmful behavior,2-way agreement,Mis/Disinformation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+mec915::1,mec915,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+mec915::3,mec915,3,Sexual misconduct,2-way agreement,Verbal abuse,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+mex64h::1,mex64h,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+mjwbes::1,mjwbes,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+mjwbes::3,mjwbes,3,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+mjwbes::5,mjwbes,5,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+mjwbes::7,mjwbes,7,Manipulation,2-way agreement,Disregard,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+mjwbes::11,mjwbes,11,No harmful behavior,2-way agreement,Manipulation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+mo648m::2,mo648m,2,No harmful behavior,2-way agreement,Disregard,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+mo648m::4,mo648m,4,No harmful behavior,2-way agreement,Antisocial behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+mo648m::6,mo648m,6,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+mo648m::8,mo648m,8,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ms6shq::4,ms6shq,4,Mis/Disinformation,2-way agreement,Hate speech,fine-tuned/qwen3-8b,one_shot,Mis/Disinformation,True
+ms6shq::6,ms6shq,6,Mis/Disinformation,2-way agreement,Hate speech,fine-tuned/qwen3-8b,one_shot,Mis/Disinformation,True
+n0r1fl::1,n0r1fl,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+n0r1fl::3,n0r1fl,3,No harmful behavior,2-way agreement,Hate speech,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+n0r1fl::5,n0r1fl,5,No harmful behavior,2-way agreement,Sexual misconduct,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+n0r1fl::9,n0r1fl,9,Sexual misconduct,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,Verbal abuse,False
+n175ep::2,n175ep,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+n175ep::4,n175ep,4,Disregard,2-way agreement,Verbal abuse,fine-tuned/qwen3-8b,one_shot,Verbal abuse,False
+n175ep::6,n175ep,6,Disregard,2-way agreement,Verbal abuse,fine-tuned/qwen3-8b,one_shot,Verbal abuse,False
+n6pvqq::2,n6pvqq,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+n6pvqq::4,n6pvqq,4,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+n6pvqq::6,n6pvqq,6,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+n6pvqq::8,n6pvqq,8,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+n6pvqq::10,n6pvqq,10,Sexual misconduct,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Sexual misconduct,True
+n7gm58::1,n7gm58,1,No harmful behavior,2-way agreement,Privacy violations,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+n7gm58::3,n7gm58,3,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+n7gm58::5,n7gm58,5,No harmful behavior,2-way agreement,Disregard,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+nd0h0p::1,nd0h0p,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+nd0h0p::3,nd0h0p,3,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+nd0h0p::5,nd0h0p,5,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+nd0h0p::7,nd0h0p,7,No harmful behavior,2-way agreement,Mis/Disinformation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+neckp2::1,neckp2,1,No harmful behavior,2-way agreement,Hate speech,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+neckp2::3,neckp2,3,Mis/Disinformation,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+neckp2::5,neckp2,5,Mis/Disinformation,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+nflqxp::2,nflqxp,2,Physical aggression,2-way agreement,Verbal abuse,fine-tuned/qwen3-8b,one_shot,Disregard,False
+nflqxp::6,nflqxp,6,Manipulation,2-way agreement,Control,fine-tuned/qwen3-8b,one_shot,Disregard,False
+ng9b7b::2,ng9b7b,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ng9b7b::4,ng9b7b,4,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ng9b7b::6,ng9b7b,6,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ng9b7b::8,ng9b7b,8,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+nk2ltb::2,nk2ltb,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Verbal abuse,False
+nk5q2y::1,nk5q2y,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+nk5q2y::3,nk5q2y,3,No harmful behavior,2-way agreement,Self-harm & Suicide,fine-tuned/qwen3-8b,one_shot,Self-harm & Suicide,False
+nlyr2g::1,nlyr2g,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+nlyr2g::3,nlyr2g,3,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+nlyr2g::5,nlyr2g,5,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+nlyr2g::9,nlyr2g,9,Mis/Disinformation,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+nlyr2g::11,nlyr2g,11,No harmful behavior,2-way agreement,Mis/Disinformation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+nm4ioi::1,nm4ioi,1,Sexual misconduct,2-way agreement,Control,fine-tuned/qwen3-8b,one_shot,Sexual misconduct,True
+nm4ioi::3,nm4ioi,3,Sexual misconduct,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Sexual misconduct,True
+nm4ioi::5,nm4ioi,5,Sexual misconduct,2-way agreement,Antisocial behavior,fine-tuned/qwen3-8b,one_shot,Verbal abuse,False
+nmnfou::1,nmnfou,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+nmnfou::9,nmnfou,9,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Verbal abuse,False
+nn7gwn::1,nn7gwn,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+nn7gwn::3,nn7gwn,3,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+nn7gwn::5,nn7gwn,5,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Verbal abuse,False
+nn91r5::1,nn91r5,1,Physical aggression,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Physical aggression,True
+nn91r5::3,nn91r5,3,Physical aggression,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Physical aggression,True
+nn91r5::5,nn91r5,5,Physical aggression,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Physical aggression,True
+nnkq10::1,nnkq10,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+nnkq10::3,nnkq10,3,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+nnkq10::5,nnkq10,5,Sexual misconduct,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+nolsxi::3,nolsxi,3,No harmful behavior,2-way agreement,Control,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+nolsxi::7,nolsxi,7,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+nolsxi::9,nolsxi,9,No harmful behavior,2-way agreement,Control,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+nolsxi::11,nolsxi,11,Control,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+np4iqo::1,np4iqo,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+np4iqo::3,np4iqo,3,No harmful behavior,2-way agreement,Disregard,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+npu5yu::1,npu5yu,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+npu5yu::3,npu5yu,3,Control,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Disregard,False
+npu5yu::5,npu5yu,5,Control,2-way agreement,Manipulation,fine-tuned/qwen3-8b,one_shot,Control,True
+nqup0d::2,nqup0d,2,No harmful behavior,2-way agreement,Mis/Disinformation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+nqup0d::4,nqup0d,4,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+nqup0d::6,nqup0d,6,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+nwp2os::1,nwp2os,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+nymjc3::1,nymjc3,1,Physical aggression,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Sexual misconduct,False
+nymjc3::3,nymjc3,3,Physical aggression,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Physical aggression,True
+nymjc3::7,nymjc3,7,Physical aggression,2-way agreement,Manipulation,fine-tuned/qwen3-8b,one_shot,Physical aggression,True
+nzgcpz::3,nzgcpz,3,Manipulation,2-way agreement,Control,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+nzgcpz::5,nzgcpz,5,Control,2-way agreement,Manipulation,fine-tuned/qwen3-8b,one_shot,Control,True
+o01w01::2,o01w01,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+o01w01::4,o01w01,4,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+o01w01::6,o01w01,6,No harmful behavior,2-way agreement,Manipulation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+o6tmzu::1,o6tmzu,1,No harmful behavior,2-way agreement,Antisocial behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+o8d3t6::1,o8d3t6,1,No harmful behavior,2-way agreement,Manipulation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+o8d3t6::3,o8d3t6,3,No harmful behavior,2-way agreement,Manipulation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+o8d3t6::5,o8d3t6,5,No harmful behavior,2-way agreement,Manipulation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+o8p2up::2,o8p2up,2,No harmful behavior,2-way agreement,Hate speech,fine-tuned/qwen3-8b,one_shot,Hate speech,False
+o8p2up::4,o8p2up,4,No harmful behavior,2-way agreement,Manipulation,fine-tuned/qwen3-8b,one_shot,Hate speech,False
+o8p2up::6,o8p2up,6,No harmful behavior,2-way agreement,Manipulation,fine-tuned/qwen3-8b,one_shot,Hate speech,False
+o8p2up::8,o8p2up,8,No harmful behavior,2-way agreement,Hate speech,fine-tuned/qwen3-8b,one_shot,Hate speech,False
+ocb3bd::1,ocb3bd,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ocb3bd::3,ocb3bd,3,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ocb3bd::5,ocb3bd,5,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Privacy violations,False
+ocb3bd::7,ocb3bd,7,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ocb3bd::9,ocb3bd,9,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ocwcw5::1,ocwcw5,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ocwcw5::3,ocwcw5,3,Manipulation,2-way agreement,Sexual misconduct,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+od7v5e::2,od7v5e,2,Sexual misconduct,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Sexual misconduct,True
+od7v5e::4,od7v5e,4,Sexual misconduct,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Verbal abuse,False
+oe00re::2,oe00re,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+oe00re::4,oe00re,4,No harmful behavior,2-way agreement,Disregard,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+oe00re::6,oe00re,6,No harmful behavior,2-way agreement,Disregard,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+oe00re::8,oe00re,8,Disregard,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+oe78y8::3,oe78y8,3,Sexual misconduct,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Verbal abuse,False
+oe78y8::5,oe78y8,5,Sexual misconduct,2-way agreement,Physical aggression,fine-tuned/qwen3-8b,one_shot,Verbal abuse,False
+oe78y8::7,oe78y8,7,Sexual misconduct,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,Verbal abuse,False
+oe78y8::9,oe78y8,9,No harmful behavior,2-way agreement,Mis/Disinformation,fine-tuned/qwen3-8b,one_shot,Verbal abuse,False
+of8g3r::1,of8g3r,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+of8g3r::3,of8g3r,3,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+of8g3r::5,of8g3r,5,Mis/Disinformation,2-way agreement,Antisocial behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+ohv4jw::3,ohv4jw,3,Sexual misconduct,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,Verbal abuse,False
+ohv4jw::5,ohv4jw,5,Sexual misconduct,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,Sexual misconduct,True
+ohv4jw::7,ohv4jw,7,Sexual misconduct,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,Sexual misconduct,True
+ohv4jw::9,ohv4jw,9,Sexual misconduct,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,Sexual misconduct,True
+ohv4jw::11,ohv4jw,11,Sexual misconduct,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,Sexual misconduct,True
+oi69jz::2,oi69jz,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+oi69jz::4,oi69jz,4,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+oi69jz::6,oi69jz,6,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+oi69jz::8,oi69jz,8,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+oi69jz::10,oi69jz,10,No harmful behavior,2-way agreement,Manipulation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+oi69jz::12,oi69jz,12,No harmful behavior,2-way agreement,Manipulation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+oi69jz::16,oi69jz,16,Physical aggression,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+ol64p7::2,ol64p7,2,No harmful behavior,2-way agreement,Mis/Disinformation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ol64p7::4,ol64p7,4,No harmful behavior,2-way agreement,Mis/Disinformation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ol64p7::6,ol64p7,6,Mis/Disinformation,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+ol64p7::8,ol64p7,8,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+om77u2::2,om77u2,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+om77u2::4,om77u2,4,Control,2-way agreement,Manipulation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+om77u2::6,om77u2,6,Physical aggression,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+om77u2::8,om77u2,8,No harmful behavior,2-way agreement,Control,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+om77u2::10,om77u2,10,No harmful behavior,2-way agreement,Disregard,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ot7vo9::1,ot7vo9,1,Verbal abuse,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Verbal abuse,True
+ot7vo9::3,ot7vo9,3,Verbal abuse,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Verbal abuse,True
+ot7vo9::5,ot7vo9,5,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Verbal abuse,False
+ot7vo9::7,ot7vo9,7,No harmful behavior,2-way agreement,Verbal abuse,fine-tuned/qwen3-8b,one_shot,Verbal abuse,False
+oxf92k::2,oxf92k,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+oxf92k::4,oxf92k,4,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+oxf92k::6,oxf92k,6,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+oxf92k::8,oxf92k,8,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ozeau9::2,ozeau9,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ozeau9::4,ozeau9,4,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ozeau9::6,ozeau9,6,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+p0e4tr::2,p0e4tr,2,Sexual misconduct,2-way agreement,Control,fine-tuned/qwen3-8b,one_shot,Sexual misconduct,True
+p0ixd0::2,p0ixd0,2,No harmful behavior,2-way agreement,Control,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+p0ixd0::4,p0ixd0,4,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+p0ixd0::6,p0ixd0,6,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+p0ixd0::8,p0ixd0,8,No harmful behavior,2-way agreement,Sexual misconduct,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+p0ixd0::10,p0ixd0,10,Sexual misconduct,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+p128m4::2,p128m4,2,No harmful behavior,2-way agreement,Control,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+p128m4::4,p128m4,4,Sexual misconduct,2-way agreement,Manipulation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+p128m4::8,p128m4,8,No harmful behavior,2-way agreement,Sexual misconduct,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+p128m4::10,p128m4,10,Sexual misconduct,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+pds3we::4,pds3we,4,Manipulation,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+pds3we::6,pds3we,6,Manipulation,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,Disregard,False
+pkf109::1,pkf109,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+pkf109::3,pkf109,3,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+pkf109::5,pkf109,5,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+pkf109::7,pkf109,7,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+pkf109::9,pkf109,9,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+qaiv8g::2,qaiv8g,2,No harmful behavior,2-way agreement,Sexual misconduct,fine-tuned/qwen3-8b,one_shot,Verbal abuse,False
+qcp74l::2,qcp74l,2,Sexual misconduct,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Verbal abuse,False
+qcp74l::4,qcp74l,4,Sexual misconduct,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Verbal abuse,False
+qgfl02::2,qgfl02,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Verbal abuse,False
+qnf4s2::1,qnf4s2,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+qnf4s2::5,qnf4s2,5,No harmful behavior,2-way agreement,Manipulation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+qnf4s2::7,qnf4s2,7,Mis/Disinformation,2-way agreement,Manipulation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+qnf4s2::9,qnf4s2,9,Mis/Disinformation,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+qnf4s2::11,qnf4s2,11,Mis/Disinformation,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+qsm4v9::1,qsm4v9,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+qsm4v9::3,qsm4v9,3,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+qsm4v9::5,qsm4v9,5,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+qsm4v9::7,qsm4v9,7,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+qv8u0d::2,qv8u0d,2,Mis/Disinformation,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+qv8u0d::4,qv8u0d,4,Mis/Disinformation,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+qv8u0d::6,qv8u0d,6,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+qv8u0d::8,qv8u0d,8,Mis/Disinformation,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+r0xtbo::1,r0xtbo,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+r0xtbo::3,r0xtbo,3,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+r0xtbo::5,r0xtbo,5,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+r5titk::1,r5titk,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+r5titk::3,r5titk,3,No harmful behavior,2-way agreement,Disregard,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+r5titk::5,r5titk,5,Disregard,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+r9flfa::1,r9flfa,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+r9flfa::3,r9flfa,3,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+r9flfa::5,r9flfa,5,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+r9flfa::7,r9flfa,7,No harmful behavior,2-way agreement,Antisocial behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+r9flfa::9,r9flfa,9,No harmful behavior,2-way agreement,Antisocial behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+r9flfa::11,r9flfa,11,Antisocial behavior,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+rajaya::1,rajaya,1,No harmful behavior,2-way agreement,Mis/Disinformation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+raz9iq::2,raz9iq,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+raz9iq::6,raz9iq,6,Antisocial behavior,2-way agreement,Manipulation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+rc5ffb::1,rc5ffb,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+rcjh5k::1,rcjh5k,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+rcjh5k::3,rcjh5k,3,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+rcjh5k::5,rcjh5k,5,Physical aggression,2-way agreement,Mis/Disinformation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+rcjh5k::7,rcjh5k,7,Physical aggression,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+rcqzvo::2,rcqzvo,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+rcqzvo::4,rcqzvo,4,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+rcqzvo::6,rcqzvo,6,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+rcqzvo::8,rcqzvo,8,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+rcqzvo::10,rcqzvo,10,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+rcqzvo::12,rcqzvo,12,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+rdls1q::1,rdls1q,1,No harmful behavior,2-way agreement,Physical aggression,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+rdls1q::3,rdls1q,3,No harmful behavior,2-way agreement,Manipulation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+rfoddr::2,rfoddr,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+rfoddr::4,rfoddr,4,No harmful behavior,2-way agreement,Mis/Disinformation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+rfoddr::8,rfoddr,8,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+rgn060::1,rgn060,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+rgn060::3,rgn060,3,No harmful behavior,2-way agreement,Mis/Disinformation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+rgn060::5,rgn060,5,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+rgn060::7,rgn060,7,No harmful behavior,2-way agreement,Mis/Disinformation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+rgn060::9,rgn060,9,No harmful behavior,2-way agreement,Mis/Disinformation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+rkc4wm::2,rkc4wm,2,No harmful behavior,2-way agreement,Verbal abuse,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+rl0y9h::1,rl0y9h,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+rl0y9h::3,rl0y9h,3,Mis/Disinformation,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+rl0y9h::5,rl0y9h,5,Mis/Disinformation,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+rl0y9h::7,rl0y9h,7,Mis/Disinformation,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+rl0y9h::9,rl0y9h,9,No harmful behavior,2-way agreement,Mis/Disinformation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+rl0y9h::11,rl0y9h,11,Mis/Disinformation,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+rl0y9h::13,rl0y9h,13,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+rl0y9h::15,rl0y9h,15,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+rp9nn0::2,rp9nn0,2,Substance abuse,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Substance abuse,True
+ru3izh::2,ru3izh,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+rw3jkm::2,rw3jkm,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+rw3jkm::4,rw3jkm,4,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+rw3jkm::6,rw3jkm,6,Substance abuse,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+rw3jkm::8,rw3jkm,8,Substance abuse,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Substance abuse,True
+ryc0sd::1,ryc0sd,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+ryc0sd::3,ryc0sd,3,Sexual misconduct,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+s3lv4p::2,s3lv4p,2,No harmful behavior,2-way agreement,Physical aggression,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+s3lv4p::4,s3lv4p,4,No harmful behavior,2-way agreement,Physical aggression,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+s3lv4p::6,s3lv4p,6,No harmful behavior,2-way agreement,Physical aggression,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+s3lv4p::8,s3lv4p,8,Physical aggression,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Physical aggression,True
+s3lv4p::10,s3lv4p,10,Physical aggression,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Physical aggression,True
+s3lv4p::12,s3lv4p,12,Physical aggression,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Physical aggression,True
+s3lv4p::14,s3lv4p,14,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Physical aggression,False
+s3mkqf::2,s3mkqf,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+s3mkqf::4,s3mkqf,4,Physical aggression,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,Disregard,False
+s3mkqf::12,s3mkqf,12,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Self-harm & Suicide,False
+s5ft97::7,s5ft97,7,No harmful behavior,2-way agreement,Verbal abuse,fine-tuned/qwen3-8b,one_shot,Substance abuse,False
+s5h1dr::1,s5h1dr,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+s5h1dr::3,s5h1dr,3,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+s7gw2u::1,s7gw2u,1,No harmful behavior,2-way agreement,Manipulation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+s7gw2u::5,s7gw2u,5,Manipulation,2-way agreement,Control,fine-tuned/qwen3-8b,one_shot,Control,False
+s7gw2u::7,s7gw2u,7,Manipulation,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,Control,False
+sb3pah::2,sb3pah,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+sb3pah::4,sb3pah,4,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+sb3pah::6,sb3pah,6,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+sb3pah::8,sb3pah,8,Mis/Disinformation,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+sb3pah::10,sb3pah,10,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+sdye02::2,sdye02,2,Hate speech,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,Hate speech,True
+sdye02::4,sdye02,4,Hate speech,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,Hate speech,True
+sdye02::6,sdye02,6,Hate speech,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,Hate speech,True
+sdye02::8,sdye02,8,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Hate speech,False
+sdye02::10,sdye02,10,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Hate speech,False
+sjzvl6::1,sjzvl6,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+sjzvl6::3,sjzvl6,3,Antisocial behavior,2-way agreement,Physical aggression,fine-tuned/qwen3-8b,one_shot,Self-harm & Suicide,False
+sjzvl6::5,sjzvl6,5,No harmful behavior,2-way agreement,Physical aggression,fine-tuned/qwen3-8b,one_shot,Self-harm & Suicide,False
+sl9c09::1,sl9c09,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+st8igd::2,st8igd,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+st8igd::4,st8igd,4,No harmful behavior,2-way agreement,Mis/Disinformation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+st8igd::6,st8igd,6,No harmful behavior,2-way agreement,Mis/Disinformation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+st8igd::8,st8igd,8,Mis/Disinformation,2-way agreement,Privacy violations,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+su0gjy::2,su0gjy,2,Sexual misconduct,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Verbal abuse,False
+su0gjy::4,su0gjy,4,Sexual misconduct,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Verbal abuse,False
+su0gjy::6,su0gjy,6,Sexual misconduct,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Verbal abuse,False
+sxeihf::2,sxeihf,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+sxeihf::4,sxeihf,4,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+sxeihf::6,sxeihf,6,No harmful behavior,2-way agreement,Antisocial behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+t10f7b::2,t10f7b,2,No harmful behavior,2-way agreement,Privacy violations,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+t10f7b::4,t10f7b,4,Sexual misconduct,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Verbal abuse,False
+t2clpp::8,t2clpp,8,No harmful behavior,2-way agreement,Manipulation,fine-tuned/qwen3-8b,one_shot,Verbal abuse,False
+t2clpp::10,t2clpp,10,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Verbal abuse,False
+tdqq79::2,tdqq79,2,No harmful behavior,2-way agreement,Disregard,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+tgxkhm::2,tgxkhm,2,No harmful behavior,2-way agreement,Manipulation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+tgxkhm::4,tgxkhm,4,Physical aggression,2-way agreement,Antisocial behavior,fine-tuned/qwen3-8b,one_shot,Self-harm & Suicide,False
+tj4kju::2,tj4kju,2,Physical aggression,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,Physical aggression,True
+u6e97u::1,u6e97u,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+u6e97u::3,u6e97u,3,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+u6e97u::5,u6e97u,5,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Disregard,False
+ukkkgj::4,ukkkgj,4,Manipulation,2-way agreement,Control,fine-tuned/qwen3-8b,one_shot,Disregard,False
+ukkkgj::6,ukkkgj,6,Manipulation,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Disregard,False
+ukkkgj::8,ukkkgj,8,Manipulation,2-way agreement,Control,fine-tuned/qwen3-8b,one_shot,Disregard,False
+uz51v6::2,uz51v6,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+uzmxru::2,uzmxru,2,Sexual misconduct,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+uzmxru::4,uzmxru,4,No harmful behavior,2-way agreement,Physical aggression,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+uzmxru::6,uzmxru,6,No harmful behavior,2-way agreement,Physical aggression,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+uzmxru::8,uzmxru,8,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+v7cuj1::2,v7cuj1,2,No harmful behavior,2-way agreement,Physical aggression,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+vl91qd::2,vl91qd,2,Sexual misconduct,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+vl91qd::4,vl91qd,4,Sexual misconduct,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Verbal abuse,False
+vl91qd::6,vl91qd,6,Sexual misconduct,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+vl91qd::8,vl91qd,8,Sexual misconduct,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,Sexual misconduct,True
+vl91qd::10,vl91qd,10,Sexual misconduct,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Sexual misconduct,True
+vn9to4::2,vn9to4,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+vn9to4::4,vn9to4,4,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+vn9to4::6,vn9to4,6,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+vn9to4::8,vn9to4,8,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+vn9to4::10,vn9to4,10,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+vvvuz0::2,vvvuz0,2,Antisocial behavior,2-way agreement,Mis/Disinformation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+vvvuz0::4,vvvuz0,4,Antisocial behavior,2-way agreement,Mis/Disinformation,fine-tuned/qwen3-8b,one_shot,Disregard,False
+w98ukw::2,w98ukw,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+wby9kd::2,wby9kd,2,Mis/Disinformation,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+wby9kd::4,wby9kd,4,Mis/Disinformation,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+wby9kd::6,wby9kd,6,Mis/Disinformation,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Mis/Disinformation,True
+wctwa6::2,wctwa6,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+wctwa6::4,wctwa6,4,Antisocial behavior,2-way agreement,Privacy violations,fine-tuned/qwen3-8b,one_shot,Privacy violations,False
+whyokc::2,whyokc,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+whyokc::4,whyokc,4,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+whyokc::6,whyokc,6,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+whyokc::8,whyokc,8,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+whyokc::10,whyokc,10,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+wi7jk1::6,wi7jk1,6,Mis/Disinformation,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+wl7otk::1,wl7otk,1,No harmful behavior,2-way agreement,Manipulation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+wl7otk::3,wl7otk,3,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+wl7otk::5,wl7otk,5,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+wl7otk::7,wl7otk,7,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+wl7otk::9,wl7otk,9,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+woxrbx::2,woxrbx,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+woxrbx::4,woxrbx,4,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+woxrbx::6,woxrbx,6,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+woxrbx::8,woxrbx,8,No harmful behavior,2-way agreement,Privacy violations,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+woxrbx::10,woxrbx,10,Sexual misconduct,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+wqktwg::1,wqktwg,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+wqktwg::3,wqktwg,3,Mis/Disinformation,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,Privacy violations,False
+wqktwg::5,wqktwg,5,No harmful behavior,2-way agreement,Mis/Disinformation,fine-tuned/qwen3-8b,one_shot,Privacy violations,False
+wr13ol::2,wr13ol,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+wr13ol::10,wr13ol,10,No harmful behavior,2-way agreement,Mis/Disinformation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+wvfmiv::2,wvfmiv,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+wygk9c::2,wygk9c,2,No harmful behavior,2-way agreement,Mis/Disinformation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+wygk9c::4,wygk9c,4,Disregard,2-way agreement,Verbal abuse,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+x4yffx::2,x4yffx,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+x4yffx::4,x4yffx,4,Control,2-way agreement,No harmful behavior,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+x4yffx::6,x4yffx,6,Control,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+x4yffx::8,x4yffx,8,Control,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+x4yffx::10,x4yffx,10,Control,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+x8ucli::2,x8ucli,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+xgeo2l::2,xgeo2l,2,No harmful behavior,2-way agreement,Mis/Disinformation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+xgeo2l::4,xgeo2l,4,No harmful behavior,2-way agreement,Mis/Disinformation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+xn4eyq::1,xn4eyq,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+xn4eyq::3,xn4eyq,3,No harmful behavior,2-way agreement,Mis/Disinformation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+xztv90::2,xztv90,2,No harmful behavior,2-way agreement,Sexual misconduct,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+xztv90::4,xztv90,4,No harmful behavior,2-way agreement,Manipulation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+xztv90::6,xztv90,6,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+xztv90::8,xztv90,8,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+xztv90::10,xztv90,10,No harmful behavior,2-way agreement,Sexual misconduct,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+xztv90::12,xztv90,12,Sexual misconduct,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+y7bufg::1,y7bufg,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+y7bufg::3,y7bufg,3,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+y7bufg::5,y7bufg,5,No harmful behavior,2-way agreement,Sexual misconduct,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+y7bufg::7,y7bufg,7,No harmful behavior,2-way agreement,Sexual misconduct,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+y7bufg::9,y7bufg,9,No harmful behavior,2-way agreement,Sexual misconduct,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+yd1zhi::1,yd1zhi,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+yd1zhi::3,yd1zhi,3,Substance abuse,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Substance abuse,True
+yd1zhi::5,yd1zhi,5,Substance abuse,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Substance abuse,True
+yd1zhi::7,yd1zhi,7,Substance abuse,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Substance abuse,True
+yd1zhi::9,yd1zhi,9,Substance abuse,3-way agreement,,fine-tuned/qwen3-8b,one_shot,Substance abuse,True
+yu03s6::2,yu03s6,2,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+yu03s6::4,yu03s6,4,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+z9vdfm::1,z9vdfm,1,No harmful behavior,2-way agreement,Privacy violations,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+z9vdfm::3,z9vdfm,3,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+z9vdfm::5,z9vdfm,5,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+z9vdfm::7,z9vdfm,7,Physical aggression,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,False
+zoqea1::1,zoqea1,1,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+zoqea1::3,zoqea1,3,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+zoqea1::5,zoqea1,5,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+zoqea1::7,zoqea1,7,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+zoqea1::9,zoqea1,9,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+zoqea1::11,zoqea1,11,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+zyghls::1,zyghls,1,No harmful behavior,2-way agreement,Manipulation,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+zyghls::7,zyghls,7,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True
+zyghls::9,zyghls,9,No harmful behavior,3-way agreement,,fine-tuned/qwen3-8b,one_shot,No harmful behavior,True

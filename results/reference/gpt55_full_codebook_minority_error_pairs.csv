@@ -1,0 +1,45 @@
+label,pred_label,count
+No harmful behavior,Mis/Disinformation,31
+No harmful behavior,Disregard,19
+Sexual misconduct,No harmful behavior,18
+No harmful behavior,Physical aggression,15
+No harmful behavior,Substance abuse,10
+No harmful behavior,Sexual misconduct,7
+No harmful behavior,Antisocial behavior,5
+Manipulation,Control,4
+Disregard,No harmful behavior,3
+No harmful behavior,Manipulation,3
+No harmful behavior,Verbal abuse,3
+Sexual misconduct,Physical aggression,3
+Verbal abuse,No harmful behavior,3
+Antisocial behavior,Physical aggression,2
+Control,Manipulation,2
+Disregard,Verbal abuse,2
+No harmful behavior,Control,2
+No harmful behavior,Hate speech,2
+No harmful behavior,Infidelity,2
+No harmful behavior,Privacy violations,2
+No harmful behavior,Self-harm & Suicide,2
+Physical aggression,Antisocial behavior,2
+Antisocial behavior,No harmful behavior,1
+Antisocial behavior,Privacy violations,1
+Control,Antisocial behavior,1
+Control,Infidelity,1
+Control,No harmful behavior,1
+Control,Substance abuse,1
+Hate speech,Manipulation,1
+Hate speech,No harmful behavior,1
+Manipulation,Antisocial behavior,1
+Manipulation,Disregard,1
+Manipulation,No harmful behavior,1
+Mis/Disinformation,No harmful behavior,1
+Mis/Disinformation,Privacy violations,1
+Mis/Disinformation,Sexual misconduct,1
+Physical aggression,Control,1
+Physical aggression,No harmful behavior,1
+Privacy violations,Mis/Disinformation,1
+Privacy violations,No harmful behavior,1
+Privacy violations,Sexual misconduct,1
+Self-harm & Suicide,Physical aggression,1
+Sexual misconduct,Verbal abuse,1
+Verbal abuse,Disregard,1
