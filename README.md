@@ -158,3 +158,9 @@ time, the runner replaces `<context>` with the row's `context` field and
 `<current_utterance>` with its `current_line` field. These angle-bracket
 markers are template variables rather than literal text sent to the model.
 
+
+## Licensing and Terms of Use. 
+
+The released materials comprise multiple components that are governed by different terms. The annotations, coding schemes, prompts, and evaluation materials developed by the research team are released under the Creative Commons Attribution 4.0 International (CC BY 4.0) license. Associated code is released under the MIT License.
+The underlying conversation data are subject to separate data-use terms. These data are provided for research purposes only and cannot be used to identify or contact individuals, attempt re-identification, or redistribute the raw conversation data. Third-party content remains subject to the rights and terms of the original sources and is not relicensed by the research team.
+Users of the dataset are responsible for complying with these terms and any applicable ethical, institutional, legal, and platform requirements.
